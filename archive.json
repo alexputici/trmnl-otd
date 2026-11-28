@@ -2526,5 +2526,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-11-27T13:53:08.080553-06:00"
+ },
+ {
+  "date": "2026-11-28",
+  "date_label": "November 28",
+  "location": "Nashville",
+  "answer": "WSM's Barn Dance begins, later the Grand Ole Opry, 1925",
+  "wiki_url": "https://en.wikipedia.org/wiki/Grand_Ole_Opry",
+  "title": "First WSM Barn Dance broadcast",
+  "year": 1925,
+  "category": "art",
+  "image_prompt": "Inside a modest 1920s radio studio, an elderly fiddler in shirtsleeves stands poised with bow raised a finger's breadth above the strings, facing a large boxy broadcast microphone; a nervous announcer leans toward a second microphone with one hand lifted to signal silence, while two seated musicians hold banjo and guitar ready in the shadows, tangled cables and glowing vacuum-tube equipment creating palpable anticipation. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "WSM SENDS BARN DANCE OVER THE AIR",
+  "dispatch": "NASHVILLE, Nov. 29. Station WSM last night put its Saturday Barn Dance on the air from its studios here. George D. Hay introduced fiddler Uncle Jimmy Thompson and a company of old-time musicians, sending their music to listeners across the region.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-11-28T12:48:45.306155-06:00"
  }
 ]

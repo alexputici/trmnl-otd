@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-11-27T13:53:08.080553-06:00",
- "generated_at_epoch": 1795809188,
- "date": "2026-11-27",
- "date_label": "November 27",
- "location": "Hubble Telescope",
+ "generated_at": "2026-11-28T12:48:45.306155-06:00",
+ "generated_at_epoch": 1795891725,
+ "date": "2026-11-28",
+ "date_label": "November 28",
+ "location": "Nashville",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "French navy bombards Salé, 1851",
-  "wiki_url": "https://en.wikipedia.org/wiki/Bombardment_of_Sal%C3%A9_(1851)"
+  "answer": "Sodium found in an exoplanet atmosphere, 2001",
+  "wiki_url": "https://en.wikipedia.org/wiki/Sodium"
  }
 }

@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1795809188,
- "edition_date": "2026-11-27",
- "event_date_label": "November 26",
- "year": 1851,
- "location": "Salé",
- "headline": "FRENCH FLEET BOMBARDS SALÉ",
- "dispatch": "Salé, Nov. 27. French naval guns yesterday opened fire upon this Moroccan port, damaging the city and its Great Mosque. The bombardment followed a dispute between France and Morocco, and the fleet remained off the coast after the attack.",
- "answer": "French navy bombards Salé, 1851",
+ "generated_at_epoch": 1795891725,
+ "edition_date": "2026-11-28",
+ "event_date_label": "November 27",
+ "year": 2001,
+ "location": "Hubble Telescope",
+ "headline": "SODIUM DETECTED IN AIR OF DISTANT WORLD",
+ "dispatch": "Astronomers report that sodium has been detected in the atmosphere of HD 209458 b, a planet beyond the Solar System. The measurement, made during the planet’s passage before its star, gives researchers their first direct reading of an exoplanet atmosphere.",
+ "answer": "Sodium found in an exoplanet atmosphere, 2001",
  "image_url": "",
  "first_run": false
 }
