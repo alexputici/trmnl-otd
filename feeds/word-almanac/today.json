@@ -1,11 +1,11 @@
 {
- "word": "perstringe",
- "pronunciation": "per-STRINJ",
- "part_of_speech": "verb (transitive)",
- "definition": "To censure or criticize sharply; to touch upon or glance at a subject in passing, often with disapproval; in older use, to graze or scratch the surface of something.",
- "etymology": "From Latin perstringere, to bind tightly or graze across, built from per- (thoroughly, across) and stringere (to draw tight, to touch in passing). The same stringere that gives us strict and strain began its English life as a word for a glancing blow, then drifted inward to describe the glancing wound of a sharp remark.",
- "usage": "The pamphleteer took care to perstringe his rival's arguments without naming him outright, leaving readers to supply the face behind the folly — a technique that made the sting harder to answer and easier to enjoy.",
+ "word": "solstitial",
+ "pronunciation": "sol-STISH-ul",
+ "part_of_speech": "adjective",
+ "definition": "Of, relating to, or occurring at a solstice; often extended to describe the quality of light, duration, or stillness characteristic of the year's extreme turning points.",
+ "etymology": "From Latin solstitialis, itself from solstitium — the sun's standing still — built from sol (sun) and sistere (to cause to stand, to halt). The Romans imagined the sun pausing in its arc before reversing course, and the adjective carried that sense of suspended motion into English by the sixteenth century.",
+ "usage": "With the solstice less than four weeks away, the afternoons have taken on a solstitial gravity, the light already thin and retreating before you have properly used it.",
  "schema": 1,
- "generated_at_epoch": 1795808370,
- "date": "2026-11-27"
+ "generated_at_epoch": 1795890595,
+ "date": "2026-11-28"
 }
