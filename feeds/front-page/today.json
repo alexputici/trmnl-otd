@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1795891725,
- "edition_date": "2026-11-28",
- "event_date_label": "November 27",
- "year": 2001,
- "location": "Hubble Telescope",
- "headline": "SODIUM DETECTED IN AIR OF DISTANT WORLD",
- "dispatch": "Astronomers report that sodium has been detected in the atmosphere of HD 209458 b, a planet beyond the Solar System. The measurement, made during the planet’s passage before its star, gives researchers their first direct reading of an exoplanet atmosphere.",
- "answer": "Sodium found in an exoplanet atmosphere, 2001",
+ "generated_at_epoch": 1795979230,
+ "edition_date": "2026-11-29",
+ "event_date_label": "November 28",
+ "year": 1925,
+ "location": "Nashville",
+ "headline": "WSM SENDS BARN DANCE OVER THE AIR",
+ "dispatch": "NASHVILLE, Nov. 29. Station WSM last night put its Saturday Barn Dance on the air from its studios here. George D. Hay introduced fiddler Uncle Jimmy Thompson and a company of old-time musicians, sending their music to listeners across the region.",
+ "answer": "WSM's Barn Dance begins, later the Grand Ole Opry, 1925",
  "image_url": "",
  "first_run": false
 }

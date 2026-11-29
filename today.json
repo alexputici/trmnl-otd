@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-11-28T12:48:45.306155-06:00",
- "generated_at_epoch": 1795891725,
- "date": "2026-11-28",
- "date_label": "November 28",
- "location": "Nashville",
+ "generated_at": "2026-11-29T13:07:10.545462-06:00",
+ "generated_at_epoch": 1795979230,
+ "date": "2026-11-29",
+ "date_label": "November 29",
+ "location": "Cape Canaveral",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "Sodium found in an exoplanet atmosphere, 2001",
-  "wiki_url": "https://en.wikipedia.org/wiki/Sodium"
+  "answer": "WSM's Barn Dance begins, later the Grand Ole Opry, 1925",
+  "wiki_url": "https://en.wikipedia.org/wiki/Grand_Ole_Opry"
  }
 }

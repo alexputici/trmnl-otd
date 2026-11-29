@@ -2542,5 +2542,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-11-28T12:48:45.306155-06:00"
+ },
+ {
+  "date": "2026-11-29",
+  "date_label": "November 29",
+  "location": "Cape Canaveral",
+  "answer": "Enos becomes first chimp to orbit Earth, 1961",
+  "wiki_url": "https://en.wikipedia.org/wiki/Mercury-Atlas_5",
+  "title": "Enos prepares to orbit Earth",
+  "year": 1961,
+  "category": "science",
+  "image_prompt": "Ten seconds before launch, a Mercury capsule crowns a towering Atlas rocket on its pad, white vapor streaming across the ground as the service gantry has just swung aside; through the tiny capsule window, the alert silhouette of a chimpanzee in a flight couch is barely visible, while technicians retreat below and the dawn sky hangs tense overhead. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "CHIMPANZEE SENT ALOFT IN ORBITAL CAPSULE",
+  "dispatch": "CAPE CANAVERAL, Nov. 30. Enos, a chimpanzee trained by the United States space program, was carried into orbit yesterday aboard Mercury-Atlas 5. The capsule completed two circuits of Earth and was recovered in the Atlantic, providing a crucial test of the Mercury system before a manned flight.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-11-29T13:07:10.545462-06:00"
  }
 ]
