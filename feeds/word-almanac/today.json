@@ -1,11 +1,11 @@
 {
- "word": "solstitial",
- "pronunciation": "sol-STISH-ul",
- "part_of_speech": "adjective",
- "definition": "Of, relating to, or occurring at a solstice; often extended to describe the quality of light, duration, or stillness characteristic of the year's extreme turning points.",
- "etymology": "From Latin solstitialis, itself from solstitium — the sun's standing still — built from sol (sun) and sistere (to cause to stand, to halt). The Romans imagined the sun pausing in its arc before reversing course, and the adjective carried that sense of suspended motion into English by the sixteenth century.",
- "usage": "With the solstice less than four weeks away, the afternoons have taken on a solstitial gravity, the light already thin and retreating before you have properly used it.",
+ "word": "chilblain",
+ "pronunciation": "CHIL-blayn",
+ "part_of_speech": "noun",
+ "definition": "A painful, itchy inflammation of the skin — typically on fingers, toes, ears, or nose — caused by repeated exposure to cold, damp air just above freezing, resulting in poor circulation, redness, and sometimes blistering.",
+ "etymology": "Old English cyle, meaning cold or chill, fused with the Germanic blegen, a blister or sore. The pairing is ancient and honest: the word describes exactly the injury and nothing else, two plain syllables that have been flinching at frost since the Middle Ages.",
+ "usage": "By late November the schoolchildren who waited at the exposed corner for the morning bus had begun to show the telltale scarlet patches on their knuckles — the first chilblains of the season, duly ignored and duly suffered.",
  "schema": 1,
- "generated_at_epoch": 1795890595,
- "date": "2026-11-28"
+ "generated_at_epoch": 1795978354,
+ "date": "2026-11-29"
 }
