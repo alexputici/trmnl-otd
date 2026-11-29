@@ -1,11 +1,11 @@
 {
- "word": "chilblain",
- "pronunciation": "CHIL-blayn",
- "part_of_speech": "noun",
- "definition": "A painful, itchy inflammation of the skin — typically on fingers, toes, ears, or nose — caused by repeated exposure to cold, damp air just above freezing, resulting in poor circulation, redness, and sometimes blistering.",
- "etymology": "Old English cyle, meaning cold or chill, fused with the Germanic blegen, a blister or sore. The pairing is ancient and honest: the word describes exactly the injury and nothing else, two plain syllables that have been flinching at frost since the Middle Ages.",
- "usage": "By late November the schoolchildren who waited at the exposed corner for the morning bus had begun to show the telltale scarlet patches on their knuckles — the first chilblains of the season, duly ignored and duly suffered.",
+ "word": "adventitious",
+ "pronunciation": "ad-ven-TISH-us",
+ "part_of_speech": "adjective",
+ "definition": "Arising by chance or from an external source rather than as an essential or natural part; in botany and anatomy, developing in an unusual place.",
+ "etymology": "From Latin adventicius, “coming from abroad,” built on advenire, “to arrive.” An adventitious thing is, at heart, something that has turned up at the door.",
+ "usage": "With Advent near, it is a fitting word for an adventitious gust of winter: a visitor, not yet a permanent resident.",
  "schema": 1,
- "generated_at_epoch": 1795978354,
+ "generated_at_epoch": 1795978431,
  "date": "2026-11-29"
 }
