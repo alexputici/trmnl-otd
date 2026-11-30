@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-11-29T13:07:10.545462-06:00",
- "generated_at_epoch": 1795979230,
- "date": "2026-11-29",
- "date_label": "November 29",
- "location": "Cape Canaveral",
+ "generated_at": "2026-11-30T17:59:58.598277-06:00",
+ "generated_at_epoch": 1796083198,
+ "date": "2026-11-30",
+ "date_label": "November 30",
+ "location": "Sylacauga",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "WSM's Barn Dance begins, later the Grand Ole Opry, 1925",
-  "wiki_url": "https://en.wikipedia.org/wiki/Grand_Ole_Opry"
+  "answer": "Enos becomes first chimp to orbit Earth, 1961",
+  "wiki_url": "https://en.wikipedia.org/wiki/Mercury-Atlas_5"
  }
 }

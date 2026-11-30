@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1795979230,
- "edition_date": "2026-11-29",
- "event_date_label": "November 28",
- "year": 1925,
- "location": "Nashville",
- "headline": "WSM SENDS BARN DANCE OVER THE AIR",
- "dispatch": "NASHVILLE, Nov. 29. Station WSM last night put its Saturday Barn Dance on the air from its studios here. George D. Hay introduced fiddler Uncle Jimmy Thompson and a company of old-time musicians, sending their music to listeners across the region.",
- "answer": "WSM's Barn Dance begins, later the Grand Ole Opry, 1925",
+ "generated_at_epoch": 1796083198,
+ "edition_date": "2026-11-30",
+ "event_date_label": "November 29",
+ "year": 1961,
+ "location": "Cape Canaveral",
+ "headline": "CHIMPANZEE SENT ALOFT IN ORBITAL CAPSULE",
+ "dispatch": "CAPE CANAVERAL, Nov. 30. Enos, a chimpanzee trained by the United States space program, was carried into orbit yesterday aboard Mercury-Atlas 5. The capsule completed two circuits of Earth and was recovered in the Atlantic, providing a crucial test of the Mercury system before a manned flight.",
+ "answer": "Enos becomes first chimp to orbit Earth, 1961",
  "image_url": "",
  "first_run": false
 }
