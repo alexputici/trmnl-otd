@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-11-30T17:59:58.598277-06:00",
- "generated_at_epoch": 1796083198,
- "date": "2026-11-30",
- "date_label": "November 30",
- "location": "Sylacauga",
+ "generated_at": "2026-12-02T02:43:31.840063-06:00",
+ "generated_at_epoch": 1796201011,
+ "date": "2026-12-02",
+ "date_label": "December 2",
+ "location": "Chicago",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "Enos becomes first chimp to orbit Earth, 1961",
-  "wiki_url": "https://en.wikipedia.org/wiki/Mercury-Atlas_5"
+  "answer": "A meteorite strikes Ann Hodges in her home, 1954",
+  "wiki_url": "https://en.wikipedia.org/wiki/Sylacauga_(meteorite)"
  }
 }

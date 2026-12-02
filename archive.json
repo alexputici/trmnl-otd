@@ -2574,5 +2574,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-11-30T17:59:58.598277-06:00"
+ },
+ {
+  "date": "2026-12-02",
+  "date_label": "December 2",
+  "location": "Chicago",
+  "answer": "First self-sustaining nuclear chain reaction, 1942",
+  "wiki_url": "https://en.wikipedia.org/wiki/Manhattan_Project",
+  "title": "Chicago Pile-1 reaches criticality",
+  "year": 1942,
+  "category": "science",
+  "image_prompt": "Beneath the abandoned football stands of a university stadium, a tense physicist in shirtsleeves grips the handle of a control rod poised above a towering crude lattice of graphite blocks and uranium, while colleagues watch analog gauges and hold their breath; one safety worker stands ready with an axe beside a rope, ten seconds before the decisive withdrawal. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "ATOMIC PILE ACHIEVES CHAIN REACTION IN CHICAGO",
+  "dispatch": "University of Chicago physicists led by Enrico Fermi have brought their experimental graphite-and-uranium pile into the first self-sustaining nuclear chain reaction. The apparatus, assembled beneath Stagg Field, produced a controlled reaction after its control rods were withdrawn.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-02T02:43:31.840063-06:00"
  }
 ]
