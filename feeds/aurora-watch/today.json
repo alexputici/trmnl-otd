@@ -1,11 +1,11 @@
 {
- "kp_now": 1.67,
- "kp_max_tonight": 2.0,
+ "kp_now": 1.33,
+ "kp_max_tonight": 2.33,
  "verdict": "Quiet",
  "advice": "not tonight, probably",
- "scale_pct": 22,
+ "scale_pct": 26,
  "moon_note": "some moonlight",
  "schema": 1,
- "generated_at_epoch": 1796082168,
- "date": "2026-11-30"
+ "generated_at_epoch": 1796199352,
+ "date": "2026-12-02"
 }
