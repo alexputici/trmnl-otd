@@ -1,11 +1,11 @@
 {
- "word": "Andermas",
- "pronunciation": "AN-der-mass",
- "part_of_speech": "noun",
- "definition": "The feast of St Andrew, observed on 30 November; traditionally, also the opening of the winter or Advent season in parts of Britain and Scotland.",
- "etymology": "A compact old calendar-name: Andrew, the apostle whose feast it marks, joined to Mass. It is the English cousin of the more familiar Michaelmas.",
- "usage": "By Andermas, the first hard frost had silvered the fields.",
+ "word": "hodiernal",
+ "pronunciation": "hoh-DYE-er-nəl",
+ "part_of_speech": "adjective",
+ "definition": "Of or belonging to today; occurring today.",
+ "etymology": "It came into English through Latin hodiernus, “of today,” built from hodie, “today” — literally hoc die, “on this day.” A small ancient phrase still pinned to the present moment.",
+ "usage": "Let the hodiernal weather decide whether December 2 calls for a walk or a fire.",
  "schema": 1,
- "generated_at_epoch": 1796082216,
- "date": "2026-11-30"
+ "generated_at_epoch": 1796199397,
+ "date": "2026-12-02"
 }

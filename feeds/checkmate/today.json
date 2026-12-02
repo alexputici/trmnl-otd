@@ -1,7 +1,7 @@
 {
  "image_url": "https://raw.githubusercontent.com/alexputici/trmnl-otd/main/feeds/checkmate/2026-12-02.png?v=1820ef2bb818",
  "to_move": "White",
- "rating": 1881,
+ "rating": 1946,
  "moves_to_win": 3,
  "puzzle_url": "https://lichess.org/training/hXNHy",
  "yesterday": {
@@ -9,6 +9,6 @@
   "rating": 2035
  },
  "schema": 1,
- "generated_at_epoch": 1796199352,
+ "generated_at_epoch": 1796199397,
  "date": "2026-12-02"
 }
