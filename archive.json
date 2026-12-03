@@ -2590,5 +2590,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-02T02:43:31.840063-06:00"
+ },
+ {
+  "date": "2026-12-03",
+  "date_label": "December 3",
+  "location": "Kingston",
+  "answer": "Bob Marley survives a gun attack in Kingston, 1976",
+  "wiki_url": "https://en.wikipedia.org/wiki/Reggae",
+  "title": "Attempt on Bob Marley",
+  "year": 1976,
+  "category": "art",
+  "image_prompt": "Ten seconds before violence erupts: inside a modest Kingston house during an evening rehearsal, a dreadlocked reggae guitarist stands beside a microphone with an electric guitar, turning toward a half-open doorway; beyond it, seven shadowy armed men crowd the porch while startled bandmates freeze among amplifiers and cables. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "GUNMEN WOUND REGGAE STAR IN KINGSTON",
+  "dispatch": "Seven gunmen entered the Kingston home of reggae singer Bob Marley during an evening rehearsal and fired on those inside. Marley, his wife Rita and manager Don Taylor were wounded, but all survived; the singer is expected to appear at Saturday's Smile Jamaica concert.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-03T07:14:59.632047-06:00"
  }
 ]

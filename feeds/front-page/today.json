@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1796201011,
- "edition_date": "2026-12-02",
- "event_date_label": "November 30",
- "year": 1954,
- "location": "Sylacauga",
- "headline": "STONE FROM SKY STRIKES SLEEPING ALABAMA WOMAN",
- "dispatch": "SYLACAUGA, Ala., Nov. 30. A meteorite crashed through the roof of the Hodges home this afternoon and struck Mrs. Ann Hodges as she rested on a bed. The stone, after smashing through the ceiling, bruised her hip; she was treated for her injuries.",
- "answer": "A meteorite strikes Ann Hodges in her home, 1954",
+ "generated_at_epoch": 1796303699,
+ "edition_date": "2026-12-03",
+ "event_date_label": "December 2",
+ "year": 1942,
+ "location": "Chicago",
+ "headline": "ATOMIC PILE ACHIEVES CHAIN REACTION IN CHICAGO",
+ "dispatch": "University of Chicago physicists led by Enrico Fermi have brought their experimental graphite-and-uranium pile into the first self-sustaining nuclear chain reaction. The apparatus, assembled beneath Stagg Field, produced a controlled reaction after its control rods were withdrawn.",
+ "answer": "First self-sustaining nuclear chain reaction, 1942",
  "image_url": "",
  "first_run": false
 }
