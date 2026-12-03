@@ -1,11 +1,11 @@
 {
- "word": "hodiernal",
- "pronunciation": "hoh-DYE-er-nəl",
- "part_of_speech": "adjective",
- "definition": "Of or belonging to today; occurring today.",
- "etymology": "It came into English through Latin hodiernus, “of today,” built from hodie, “today” — literally hoc die, “on this day.” A small ancient phrase still pinned to the present moment.",
- "usage": "Let the hodiernal weather decide whether December 2 calls for a walk or a fire.",
+ "word": "demulcent",
+ "pronunciation": "dih-MUL-sənt",
+ "part_of_speech": "noun; adjective",
+ "definition": "A soothing agent, especially one that relieves irritation of the throat or other mucous membranes; soothing in effect.",
+ "etymology": "From Latin demulcens, “soothing” or “caressing,” the present participle of demulcere. The word imagines relief not as a cure with a hammer, but as something that gently strokes an irritation quiet.",
+ "usage": "Honey and marshmallow root are traditional demulcents for a raw winter throat.",
  "schema": 1,
- "generated_at_epoch": 1796199397,
- "date": "2026-12-02"
+ "generated_at_epoch": 1796302457,
+ "date": "2026-12-03"
 }
