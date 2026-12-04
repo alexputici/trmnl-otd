@@ -1,14 +1,14 @@
 {
- "image_url": "https://raw.githubusercontent.com/alexputici/trmnl-otd/main/feeds/checkmate/2026-12-03.png?v=ccb1ae7d2319",
+ "image_url": "https://raw.githubusercontent.com/alexputici/trmnl-otd/main/feeds/checkmate/2026-12-04.png?v=c7ba7231ab6d",
  "to_move": "White",
- "rating": 1790,
+ "rating": 1988,
  "moves_to_win": 3,
- "puzzle_url": "https://lichess.org/training/wuUVP",
+ "puzzle_url": "https://lichess.org/training/HEZam",
  "yesterday": {
-  "solution": "Rexf2 exf2 Bh7+ Kxh7 Rxf8",
-  "rating": 1946
+  "solution": "Rxe5 dxe5 Nf6+ gxf6 Qxd7",
+  "rating": 1790
  },
  "schema": 1,
- "generated_at_epoch": 1796302457,
- "date": "2026-12-03"
+ "generated_at_epoch": 1796412452,
+ "date": "2026-12-04"
 }
