@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1796303699,
- "edition_date": "2026-12-03",
- "event_date_label": "December 2",
- "year": 1942,
- "location": "Chicago",
- "headline": "ATOMIC PILE ACHIEVES CHAIN REACTION IN CHICAGO",
- "dispatch": "University of Chicago physicists led by Enrico Fermi have brought their experimental graphite-and-uranium pile into the first self-sustaining nuclear chain reaction. The apparatus, assembled beneath Stagg Field, produced a controlled reaction after its control rods were withdrawn.",
- "answer": "First self-sustaining nuclear chain reaction, 1942",
+ "generated_at_epoch": 1796413268,
+ "edition_date": "2026-12-04",
+ "event_date_label": "December 3",
+ "year": 1976,
+ "location": "Kingston",
+ "headline": "GUNMEN WOUND REGGAE STAR IN KINGSTON",
+ "dispatch": "Seven gunmen entered the Kingston home of reggae singer Bob Marley during an evening rehearsal and fired on those inside. Marley, his wife Rita and manager Don Taylor were wounded, but all survived; the singer is expected to appear at Saturday's Smile Jamaica concert.",
+ "answer": "Bob Marley survives a gun attack in Kingston, 1976",
  "image_url": "",
  "first_run": false
 }

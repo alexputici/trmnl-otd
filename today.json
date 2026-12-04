@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T07:14:59.632047-06:00",
- "generated_at_epoch": 1796303699,
- "date": "2026-12-03",
- "date_label": "December 3",
- "location": "Kingston",
+ "generated_at": "2026-12-04T13:41:08.253661-06:00",
+ "generated_at_epoch": 1796413268,
+ "date": "2026-12-04",
+ "date_label": "December 4",
+ "location": "Azores",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "First self-sustaining nuclear chain reaction, 1942",
-  "wiki_url": "https://en.wikipedia.org/wiki/Manhattan_Project"
+  "answer": "Bob Marley survives a gun attack in Kingston, 1976",
+  "wiki_url": "https://en.wikipedia.org/wiki/Reggae"
  }
 }

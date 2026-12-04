@@ -2606,5 +2606,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-03T07:14:59.632047-06:00"
+ },
+ {
+  "date": "2026-12-04",
+  "date_label": "December 4",
+  "location": "Azores",
+  "answer": "Mary Celeste is found abandoned at sea, 1872",
+  "wiki_url": "https://en.wikipedia.org/wiki/Brigantine",
+  "title": "Mary Celeste found adrift",
+  "year": 1872,
+  "category": "exploration",
+  "image_prompt": "From the deck of a small nineteenth-century brig in a rolling Atlantic swell, a startled sailor grips a spyglass toward a larger battered merchant vessel drifting close ahead under partly set sails, no figures visible aboard her, loose rigging whipping in the wind and dark water between the ships, the instant before the hail that will reveal her eerie silence. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "DESERTED BRIG FOUND ADRIFT OFF THE AZORES",
+  "dispatch": "The British brig Dei Gratia has come upon the merchant vessel Mary Celeste adrift off the Azores. Her sails were partly set and her cargo remained aboard, but her captain, crew and passengers were nowhere to be found. The salvors have taken the vessel in tow for Gibraltar.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-04T13:41:08.253661-06:00"
  }
 ]
