@@ -1,15 +1,15 @@
 {
- "kind": "quiet",
- "headline": "An ordinary day outside.",
- "observation": "Nothing in the forecast is scarce enough to rearrange the day.",
- "action": "Go when you want. The forecast makes no claim on you.",
- "signal": "No rare window",
- "current": 3,
+ "kind": "aurora",
+ "headline": "The north has a real opening.",
+ "observation": "Kp 4.7 meets 0% cloud near 12 a.m..",
+ "action": "Step outside during 11 p.m.-1 a.m. and look north.",
+ "signal": "Kp 4.7",
+ "current": -3,
  "high": 3,
  "low": -4,
- "aqi": 42,
+ "aqi": 41,
  "light": "8h 09m",
  "schema": 1,
- "generated_at_epoch": 1796417217,
+ "generated_at_epoch": 1796439217,
  "date": "2026-12-04"
 }
