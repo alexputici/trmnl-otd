@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T13:41:08.253661-06:00",
- "generated_at_epoch": 1796413268,
- "date": "2026-12-04",
- "date_label": "December 4",
- "location": "Azores",
+ "generated_at": "2026-12-05T13:11:36.592865-06:00",
+ "generated_at_epoch": 1796497896,
+ "date": "2026-12-05",
+ "date_label": "December 5",
+ "location": "South Georgia",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "Bob Marley survives a gun attack in Kingston, 1976",
-  "wiki_url": "https://en.wikipedia.org/wiki/Reggae"
+  "answer": "Mary Celeste is found abandoned at sea, 1872",
+  "wiki_url": "https://en.wikipedia.org/wiki/Brigantine"
  }
 }

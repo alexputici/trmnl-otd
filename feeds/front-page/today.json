@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1796413268,
- "edition_date": "2026-12-04",
- "event_date_label": "December 3",
- "year": 1976,
- "location": "Kingston",
- "headline": "GUNMEN WOUND REGGAE STAR IN KINGSTON",
- "dispatch": "Seven gunmen entered the Kingston home of reggae singer Bob Marley during an evening rehearsal and fired on those inside. Marley, his wife Rita and manager Don Taylor were wounded, but all survived; the singer is expected to appear at Saturday's Smile Jamaica concert.",
- "answer": "Bob Marley survives a gun attack in Kingston, 1976",
+ "generated_at_epoch": 1796497896,
+ "edition_date": "2026-12-05",
+ "event_date_label": "December 4",
+ "year": 1872,
+ "location": "Azores",
+ "headline": "DESERTED BRIG FOUND ADRIFT OFF THE AZORES",
+ "dispatch": "The British brig Dei Gratia has come upon the merchant vessel Mary Celeste adrift off the Azores. Her sails were partly set and her cargo remained aboard, but her captain, crew and passengers were nowhere to be found. The salvors have taken the vessel in tow for Gibraltar.",
+ "answer": "Mary Celeste is found abandoned at sea, 1872",
  "image_url": "",
  "first_run": false
 }

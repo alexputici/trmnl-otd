@@ -2622,5 +2622,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-04T13:41:08.253661-06:00"
+ },
+ {
+  "date": "2026-12-05",
+  "date_label": "December 5",
+  "location": "South Georgia",
+  "answer": "Shackleton's Antarctic expedition begins, 1914",
+  "wiki_url": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition",
+  "title": "Shackleton's Endurance sails",
+  "year": 1914,
+  "category": "exploration",
+  "image_prompt": "At Grytviken's icy wharf, the steamship Endurance strains at its mooring lines, its funnels breathing dark smoke; Sir Ernest Shackleton stands aboard near the rail while sailors make a final cast-off, crates and sled dogs on the dock, black Antarctic water and steep snow-covered mountains beyond. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "SHACKLETON SAILS FOR ANTARCTIC CROSSING",
+  "dispatch": "Sir Ernest Shackleton's Endurance has cleared Grytviken, South Georgia, with men, dogs and stores for an attempt to cross Antarctica by land. The party intends to reach the Weddell Sea coast and traverse the continent to the Ross Sea.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-05T13:11:36.592865-06:00"
  }
 ]
