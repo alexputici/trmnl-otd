@@ -1,16 +1,15 @@
 {
  "setup_needed": false,
  "login": "alexputici",
- "total_28d": 2841,
- "commits_28d": 1726,
- "prs_28d": 723,
- "issues_28d": 385,
+ "total_28d": 3211,
+ "commits_28d": 2096,
+ "prs_28d": 724,
+ "issues_28d": 384,
  "reviews_28d": 4,
  "streak_days": 28,
- "today_count": 39,
+ "today_count": 267,
  "top_repos": [],
  "levels": [
-  1,
   2,
   1,
   1,
@@ -37,9 +36,10 @@
   3,
   2,
   1,
-  1
+  2,
+  3
  ],
  "schema": 1,
- "generated_at_epoch": 1796412452,
- "date": "2026-12-04"
+ "generated_at_epoch": 1796497090,
+ "date": "2026-12-05"
 }
