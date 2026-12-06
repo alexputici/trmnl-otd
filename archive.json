@@ -2638,5 +2638,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-05T13:11:36.592865-06:00"
+ },
+ {
+  "date": "2026-12-06",
+  "date_label": "December 6",
+  "location": "Halifax Harbour",
+  "answer": "Halifax Explosion devastates the harbour, 1917",
+  "wiki_url": "https://en.wikipedia.org/wiki/TNT",
+  "title": "Halifax harbour explosion",
+  "year": 1917,
+  "category": "disaster",
+  "image_prompt": "Ten seconds before catastrophe: a munitions ship, its deck and rigging engulfed in towering flames, drifts beside a crowded wartime harbour; dockworkers and families have stopped to stare from the wharves and upper windows, while a tug strains nearby and dark smoke curls over warehouses. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "HALIFAX ROCKED BY TERRIFIC EXPLOSION",
+  "dispatch": "A blazing French cargo ship exploded in Halifax Harbour yesterday morning after a collision with the Belgian relief vessel Imo. The blast shattered much of the waterfront, wrecked homes and ships, and sent a destructive wave across the harbour.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-06T13:10:03.095435-06:00"
  }
 ]

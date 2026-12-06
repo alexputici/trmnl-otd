@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1796497896,
- "edition_date": "2026-12-05",
- "event_date_label": "December 4",
- "year": 1872,
- "location": "Azores",
- "headline": "DESERTED BRIG FOUND ADRIFT OFF THE AZORES",
- "dispatch": "The British brig Dei Gratia has come upon the merchant vessel Mary Celeste adrift off the Azores. Her sails were partly set and her cargo remained aboard, but her captain, crew and passengers were nowhere to be found. The salvors have taken the vessel in tow for Gibraltar.",
- "answer": "Mary Celeste is found abandoned at sea, 1872",
+ "generated_at_epoch": 1796584203,
+ "edition_date": "2026-12-06",
+ "event_date_label": "December 5",
+ "year": 1914,
+ "location": "South Georgia",
+ "headline": "SHACKLETON SAILS FOR ANTARCTIC CROSSING",
+ "dispatch": "Sir Ernest Shackleton's Endurance has cleared Grytviken, South Georgia, with men, dogs and stores for an attempt to cross Antarctica by land. The party intends to reach the Weddell Sea coast and traverse the continent to the Ross Sea.",
+ "answer": "Shackleton's Antarctic expedition begins, 1914",
  "image_url": "",
  "first_run": false
 }

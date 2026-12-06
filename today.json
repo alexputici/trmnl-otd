@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-05T13:11:36.592865-06:00",
- "generated_at_epoch": 1796497896,
- "date": "2026-12-05",
- "date_label": "December 5",
- "location": "South Georgia",
+ "generated_at": "2026-12-06T13:10:03.095435-06:00",
+ "generated_at_epoch": 1796584203,
+ "date": "2026-12-06",
+ "date_label": "December 6",
+ "location": "Halifax Harbour",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "Mary Celeste is found abandoned at sea, 1872",
-  "wiki_url": "https://en.wikipedia.org/wiki/Brigantine"
+  "answer": "Shackleton's Antarctic expedition begins, 1914",
+  "wiki_url": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition"
  }
 }
