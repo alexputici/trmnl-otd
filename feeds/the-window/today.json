@@ -1,15 +1,15 @@
 {
- "kind": "quiet",
- "headline": "An ordinary day outside.",
- "observation": "Nothing in the forecast is scarce enough to rearrange the day.",
- "action": "Go when you want. The forecast makes no claim on you.",
- "signal": "No rare window",
- "current": -2,
- "high": 4,
- "low": -4,
- "aqi": 44,
- "light": "8h 07m",
+ "kind": "warming",
+ "headline": "A warm turn arrives.",
+ "observation": "The temperature climbs 13 degrees from now to 2 p.m..",
+ "action": "Trade the morning layer for the late afternoon.",
+ "signal": "+13° · 2 p.m.",
+ "current": -6,
+ "high": 7,
+ "low": -6,
+ "aqi": 52,
+ "light": "8h 06m",
  "schema": 1,
- "generated_at_epoch": 1796523551,
- "date": "2026-12-05"
+ "generated_at_epoch": 1796557797,
+ "date": "2026-12-06"
 }
