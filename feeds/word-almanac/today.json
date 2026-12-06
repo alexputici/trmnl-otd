@@ -1,11 +1,11 @@
 {
- "word": "rorate",
- "pronunciation": "roh-RAH-tay",
- "part_of_speech": "noun; adjective",
- "definition": "A traditional Advent votive Mass celebrated before dawn in honor of the Virgin Mary; also, relating to that service.",
- "etymology": "It comes from the opening Latin words of Isaiah 45:8, Rorate caeli desuper—“Drop down, ye heavens, from above.” The verb rorare means “to bedew,” from ros, “dew”: a dawn service named for heaven’s imagined moisture.",
- "usage": "In the blue-dark hush before sunrise, the parish gathered for a candlelit rorate.",
+ "word": "surplice",
+ "pronunciation": "SUR-plis",
+ "part_of_speech": "noun",
+ "definition": "A loose, white, usually linen liturgical vestment with wide sleeves, worn by clergy or choristers over a cassock.",
+ "etymology": "It came through Old French from Medieval Latin superpelliceum, literally “something worn over fur.” In chilly medieval churches, a white vestment was put on over the fur-lined clothing that kept clergy warm.",
+ "usage": "For the Feast of St Nicholas, the choir gathered in scarlet cassocks and crisp white surplices.",
  "schema": 1,
- "generated_at_epoch": 1796497112,
- "date": "2026-12-05"
+ "generated_at_epoch": 1796583214,
+ "date": "2026-12-06"
 }
