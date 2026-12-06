@@ -1,12 +1,12 @@
 {
  "phase": "Waning Crescent",
  "glyph": "🌘",
- "illumination_pct": 14,
- "moon_age_days": 25.9,
+ "illumination_pct": 8,
+ "moon_age_days": 26.9,
  "next_full": "Dec 23",
  "next_new": "Dec 9",
  "darkness": "dark skies",
  "schema": 1,
- "generated_at_epoch": 1796497090,
- "date": "2026-12-05"
+ "generated_at_epoch": 1796583183,
+ "date": "2026-12-06"
 }
