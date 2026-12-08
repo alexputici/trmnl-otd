@@ -2654,5 +2654,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-06T13:10:03.095435-06:00"
+ },
+ {
+  "date": "2026-12-07",
+  "date_label": "December 7",
+  "location": "Formiae",
+  "answer": "Cicero is killed under the proscriptions, 43 BC",
+  "wiki_url": "https://en.wikipedia.org/wiki/Cicero",
+  "title": "Cicero faces his assassins",
+  "year": -43,
+  "category": "politics",
+  "image_prompt": "On a lonely coastal road outside an ancient Italian town, a covered litter has stopped abruptly; an elderly Roman statesman in a toga leans forward from its curtains, looking calmly toward armed riders closing in through wind-bent trees, while terrified bearers grip the poles. The blades are still sheathed, but the riders are only paces away. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "CICERO FALLS TO PROSCRIPTION'S SWORD",
+  "dispatch": "FORMIAE, Dec. 8. Marcus Tullius Cicero, former consul and Rome's best-known orator, was overtaken on the coast road by soldiers enforcing the triumvirate's proscription. He had fled the capital in a litter; his killing removes a leading opponent of Mark Antony from the contest for Rome.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-07T18:27:16.668650-06:00"
  }
 ]

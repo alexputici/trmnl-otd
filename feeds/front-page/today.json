@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1796584203,
- "edition_date": "2026-12-06",
- "event_date_label": "December 5",
- "year": 1914,
- "location": "South Georgia",
- "headline": "SHACKLETON SAILS FOR ANTARCTIC CROSSING",
- "dispatch": "Sir Ernest Shackleton's Endurance has cleared Grytviken, South Georgia, with men, dogs and stores for an attempt to cross Antarctica by land. The party intends to reach the Weddell Sea coast and traverse the continent to the Ross Sea.",
- "answer": "Shackleton's Antarctic expedition begins, 1914",
+ "generated_at_epoch": 1796689636,
+ "edition_date": "2026-12-07",
+ "event_date_label": "December 6",
+ "year": 1917,
+ "location": "Halifax Harbour",
+ "headline": "HALIFAX ROCKED BY TERRIFIC EXPLOSION",
+ "dispatch": "A blazing French cargo ship exploded in Halifax Harbour yesterday morning after a collision with the Belgian relief vessel Imo. The blast shattered much of the waterfront, wrecked homes and ships, and sent a destructive wave across the harbour.",
+ "answer": "Halifax Explosion devastates the harbour, 1917",
  "image_url": "",
  "first_run": false
 }

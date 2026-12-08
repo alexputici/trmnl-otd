@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-06T13:10:03.095435-06:00",
- "generated_at_epoch": 1796584203,
- "date": "2026-12-06",
- "date_label": "December 6",
- "location": "Halifax Harbour",
+ "generated_at": "2026-12-07T18:27:16.668650-06:00",
+ "generated_at_epoch": 1796689636,
+ "date": "2026-12-07",
+ "date_label": "December 7",
+ "location": "Formiae",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "Shackleton's Antarctic expedition begins, 1914",
-  "wiki_url": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition"
+  "answer": "Halifax Explosion devastates the harbour, 1917",
+  "wiki_url": "https://en.wikipedia.org/wiki/TNT"
  }
 }
