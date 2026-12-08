@@ -1,11 +1,11 @@
 {
- "word": "tintinnabulation",
- "pronunciation": "tin-tin-ab-yuh-LAY-shun",
- "part_of_speech": "noun",
- "definition": "A ringing, tinkling, or chiming sound, especially that of bells.",
- "etymology": "It comes from Latin tintinnabulum, “a little bell,” itself from tintinnare, “to jingle.” Edgar Allan Poe gave the word lasting English resonance in “The Bells.”",
- "usage": "The tintinnabulation from the church tower made the early December dusk feel festive.",
+ "word": "brumal",
+ "pronunciation": "BROO-məl",
+ "part_of_speech": "adjective",
+ "definition": "Of winter; wintry, especially in its cold, dark character.",
+ "etymology": "From Latin bruma, “the winter solstice” and then “winter,” probably shortened from brevima, “the shortest,” from brevis, “short.” The word carries the old sense of the year’s brief daylight.",
+ "usage": "A brumal hush had settled over the garden by midafternoon.",
  "schema": 1,
- "generated_at_epoch": 1796688226,
- "date": "2026-12-07"
+ "generated_at_epoch": 1796767536,
+ "date": "2026-12-08"
 }
