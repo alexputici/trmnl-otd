@@ -1,15 +1,15 @@
 {
  "kind": "severe-weather",
  "headline": "The wind is the weather.",
- "observation": "Gusts near 72 km/h are forecast around 9 a.m..",
+ "observation": "Gusts near 81 km/h are forecast around 10 a.m..",
  "action": "Choose a sheltered route and check warnings before heading far.",
- "signal": "Gusts 72",
- "current": 4,
+ "signal": "Gusts 81",
+ "current": -3,
  "high": 7,
- "low": -3,
+ "low": -4,
  "aqi": 34,
  "light": "8h 04m",
  "schema": 1,
- "generated_at_epoch": 1796688226,
+ "generated_at_epoch": 1796703713,
  "date": "2026-12-07"
 }
