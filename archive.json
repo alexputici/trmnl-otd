@@ -2670,5 +2670,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-07T18:27:16.668650-06:00"
+ },
+ {
+  "date": "2026-12-08",
+  "date_label": "December 8",
+  "location": "Belovezha Forest",
+  "answer": "Soviet Union dissolved by the Belovezha Accords, 1991",
+  "wiki_url": "https://en.wikipedia.org/wiki/Belovezha_Accords",
+  "title": "Belovezha Accords signed",
+  "year": 1991,
+  "category": "politics",
+  "image_prompt": "Inside a secluded Soviet-era forest dacha, three solemn state leaders in dark suits sit poised around a long table, fountain pens hovering a breath above a formal document; a samovar, heavy curtains, frosted windows, and pine boughs outside heighten the tense stillness, with aides watching from shadowed walls. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "THREE REPUBLICS AGREE TO END SOVIET UNION",
+  "dispatch": "Leaders of Belarus, Russia and Ukraine met at a hunting lodge in the Belovezha Forest and signed an agreement declaring that the Soviet Union no longer exists. The accord establishes a Commonwealth of Independent States among the three republics, subject to their legislatures.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-08T16:17:57.343868-06:00"
  }
 ]

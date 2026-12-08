@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1796689636,
- "edition_date": "2026-12-07",
- "event_date_label": "December 6",
- "year": 1917,
- "location": "Halifax Harbour",
- "headline": "HALIFAX ROCKED BY TERRIFIC EXPLOSION",
- "dispatch": "A blazing French cargo ship exploded in Halifax Harbour yesterday morning after a collision with the Belgian relief vessel Imo. The blast shattered much of the waterfront, wrecked homes and ships, and sent a destructive wave across the harbour.",
- "answer": "Halifax Explosion devastates the harbour, 1917",
+ "generated_at_epoch": 1796768277,
+ "edition_date": "2026-12-08",
+ "event_date_label": "December 7",
+ "year": -43,
+ "location": "Formiae",
+ "headline": "CICERO FALLS TO PROSCRIPTION'S SWORD",
+ "dispatch": "FORMIAE, Dec. 8. Marcus Tullius Cicero, former consul and Rome's best-known orator, was overtaken on the coast road by soldiers enforcing the triumvirate's proscription. He had fled the capital in a litter; his killing removes a leading opponent of Mark Antony from the contest for Rome.",
+ "answer": "Cicero is killed under the proscriptions, 43 BC",
  "image_url": "",
  "first_run": false
 }

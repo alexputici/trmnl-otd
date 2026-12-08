@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T18:27:16.668650-06:00",
- "generated_at_epoch": 1796689636,
- "date": "2026-12-07",
- "date_label": "December 7",
- "location": "Formiae",
+ "generated_at": "2026-12-08T16:17:57.343868-06:00",
+ "generated_at_epoch": 1796768277,
+ "date": "2026-12-08",
+ "date_label": "December 8",
+ "location": "Belovezha Forest",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "Halifax Explosion devastates the harbour, 1917",
-  "wiki_url": "https://en.wikipedia.org/wiki/TNT"
+  "answer": "Cicero is killed under the proscriptions, 43 BC",
+  "wiki_url": "https://en.wikipedia.org/wiki/Cicero"
  }
 }
