@@ -1,11 +1,11 @@
 {
- "kp_now": 2.0,
+ "kp_now": null,
  "kp_max_tonight": 2.67,
  "verdict": "Quiet",
  "advice": "not tonight, probably",
  "scale_pct": 30,
  "moon_note": "dark skies",
  "schema": 1,
- "generated_at_epoch": 1796583183,
- "date": "2026-12-06"
+ "generated_at_epoch": 1796688206,
+ "date": "2026-12-07"
 }

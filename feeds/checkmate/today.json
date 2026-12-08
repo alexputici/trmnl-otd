@@ -1,14 +1,14 @@
 {
- "image_url": "https://raw.githubusercontent.com/alexputici/trmnl-otd/main/feeds/checkmate/2026-12-06.png?v=ed0b00332ca6",
- "to_move": "Black",
- "rating": 2017,
- "moves_to_win": 2,
- "puzzle_url": "https://lichess.org/training/DWjND",
+ "image_url": "https://raw.githubusercontent.com/alexputici/trmnl-otd/main/feeds/checkmate/2026-12-07.png?v=6610f4ed0229",
+ "to_move": "White",
+ "rating": 1971,
+ "moves_to_win": 3,
+ "puzzle_url": "https://lichess.org/training/V2uuI",
  "yesterday": {
-  "solution": "Kb7 fxe5 c5",
-  "rating": 2065
+  "solution": "Qe5 g3 Qxd4",
+  "rating": 2017
  },
  "schema": 1,
- "generated_at_epoch": 1796583214,
- "date": "2026-12-06"
+ "generated_at_epoch": 1796688206,
+ "date": "2026-12-07"
 }
