@@ -1,11 +1,11 @@
 {
- "word": "brumal",
- "pronunciation": "BROO-məl",
+ "word": "hyaline",
+ "pronunciation": "HY-uh-lin",
  "part_of_speech": "adjective",
- "definition": "Of winter; wintry, especially in its cold, dark character.",
- "etymology": "From Latin bruma, “the winter solstice” and then “winter,” probably shortened from brevima, “the shortest,” from brevis, “short.” The word carries the old sense of the year’s brief daylight.",
- "usage": "A brumal hush had settled over the garden by midafternoon.",
+ "definition": "Glassy, transparent, or translucent; especially, clear and homogeneous in appearance, as certain bodily tissues or a thin coating of ice.",
+ "etymology": "It came into English through French and Latin from Greek hyalinos, “of glass,” formed from hýalos, “glass” or “crystal.” A clinical word kept the old image: something so clear it seems glass-made.",
+ "usage": "By dawn, a hyaline glaze had sealed the puddles along the lane.",
  "schema": 1,
- "generated_at_epoch": 1796767536,
- "date": "2026-12-08"
+ "generated_at_epoch": 1796813401,
+ "date": "2026-12-09"
 }

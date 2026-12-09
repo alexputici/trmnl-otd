@@ -1,7 +1,7 @@
 {
  "image_url": "https://raw.githubusercontent.com/alexputici/trmnl-otd/main/feeds/checkmate/2026-12-09.png?v=400034fae067",
  "to_move": "Black",
- "rating": 1976,
+ "rating": 2091,
  "moves_to_win": 3,
  "puzzle_url": "https://lichess.org/training/DNaRN",
  "yesterday": {
@@ -9,6 +9,6 @@
   "rating": 1786
  },
  "schema": 1,
- "generated_at_epoch": 1796813319,
+ "generated_at_epoch": 1796813401,
  "date": "2026-12-09"
 }
