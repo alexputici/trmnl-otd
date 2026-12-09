@@ -5,11 +5,11 @@
  "action": "Go when you want. The forecast makes no claim on you.",
  "signal": "No rare window",
  "current": 2,
- "high": 5,
- "low": -2,
+ "high": 6,
+ "low": -1,
  "aqi": 34,
  "light": "8h 02m",
  "schema": 1,
- "generated_at_epoch": 1796813401,
+ "generated_at_epoch": 1796819406,
  "date": "2026-12-09"
 }
