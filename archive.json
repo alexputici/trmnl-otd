@@ -2686,5 +2686,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-08T16:17:57.343868-06:00"
+ },
+ {
+  "date": "2026-12-09",
+  "date_label": "December 9",
+  "location": "San Francisco",
+  "answer": "Engelbart debuts the computer mouse, 1968",
+  "wiki_url": "https://en.wikipedia.org/wiki/Douglas_Engelbart",
+  "title": "Engelbart prepares the mouse demo",
+  "year": 1968,
+  "category": "science",
+  "image_prompt": "Ten seconds before a landmark technology presentation: a thoughtful engineer sits at a futuristic console on a dark auditorium stage, one hand hovering just above a small corded wooden pointing device, the other poised over a keyboard; a vast blank projection screen looms behind him while rows of expectant spectators disappear into shadow. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "NEW ELECTRONIC SYSTEM SHOWN TO SCIENTISTS",
+  "dispatch": "Douglas Engelbart yesterday demonstrated his NLS computer system before the Fall Joint Computer Conference in San Francisco. The presentation showed linked documents, shared screens and a small hand-operated pointing device that moved a marker on the display.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-09T05:14:08.868324-06:00"
  }
 ]

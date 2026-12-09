@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1796768277,
- "edition_date": "2026-12-08",
- "event_date_label": "December 7",
- "year": -43,
- "location": "Formiae",
- "headline": "CICERO FALLS TO PROSCRIPTION'S SWORD",
- "dispatch": "FORMIAE, Dec. 8. Marcus Tullius Cicero, former consul and Rome's best-known orator, was overtaken on the coast road by soldiers enforcing the triumvirate's proscription. He had fled the capital in a litter; his killing removes a leading opponent of Mark Antony from the contest for Rome.",
- "answer": "Cicero is killed under the proscriptions, 43 BC",
+ "generated_at_epoch": 1796814848,
+ "edition_date": "2026-12-09",
+ "event_date_label": "December 8",
+ "year": 1991,
+ "location": "Belovezha Forest",
+ "headline": "THREE REPUBLICS AGREE TO END SOVIET UNION",
+ "dispatch": "Leaders of Belarus, Russia and Ukraine met at a hunting lodge in the Belovezha Forest and signed an agreement declaring that the Soviet Union no longer exists. The accord establishes a Commonwealth of Independent States among the three republics, subject to their legislatures.",
+ "answer": "Soviet Union dissolved by the Belovezha Accords, 1991",
  "image_url": "",
  "first_run": false
 }
