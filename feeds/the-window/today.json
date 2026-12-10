@@ -6,10 +6,10 @@
  "signal": "No rare window",
  "current": 2,
  "high": 10,
- "low": -1,
+ "low": 1,
  "aqi": 33,
  "light": "8h 01m",
  "schema": 1,
- "generated_at_epoch": 1796884465,
+ "generated_at_epoch": 1796894667,
  "date": "2026-12-10"
 }
