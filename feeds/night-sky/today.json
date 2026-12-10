@@ -1,12 +1,12 @@
 {
  "phase": "New Moon",
  "glyph": "🌑",
- "illumination_pct": 0,
- "moon_age_days": 0.0,
+ "illumination_pct": 1,
+ "moon_age_days": 1.0,
  "next_full": "Dec 23",
  "next_new": "Jan 7",
  "darkness": "dark skies",
  "schema": 1,
- "generated_at_epoch": 1796813319,
- "date": "2026-12-09"
+ "generated_at_epoch": 1796899728,
+ "date": "2026-12-10"
 }
