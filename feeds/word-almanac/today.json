@@ -1,11 +1,11 @@
 {
- "word": "hyaline",
- "pronunciation": "HY-uh-lin",
- "part_of_speech": "adjective",
- "definition": "Glassy, transparent, or translucent; especially, clear and homogeneous in appearance, as certain bodily tissues or a thin coating of ice.",
- "etymology": "It came into English through French and Latin from Greek hyalinos, “of glass,” formed from hýalos, “glass” or “crystal.” A clinical word kept the old image: something so clear it seems glass-made.",
- "usage": "By dawn, a hyaline glaze had sealed the puddles along the lane.",
+ "word": "decussate",
+ "pronunciation": "dih-KUSS-it",
+ "part_of_speech": "adjective; verb",
+ "definition": "Arranged or crossing in an X-shaped pattern; especially, in botany, having opposite pairs of leaves set at right angles to the pair above or below. As a verb: to cross or mark with such a pattern.",
+ "etymology": "It comes from Latin decussatus, “crossed,” from decussare. Behind that verb stands the decussis, a Roman coin worth ten asses and marked with an X—an apt little ancestor for a word about crossing lines.",
+ "usage": "The stems bore decussate leaves, each green pair making a quiet X with the next.",
  "schema": 1,
- "generated_at_epoch": 1796813401,
- "date": "2026-12-09"
+ "generated_at_epoch": 1796899799,
+ "date": "2026-12-10"
 }
