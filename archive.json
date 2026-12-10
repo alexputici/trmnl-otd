@@ -2702,5 +2702,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-09T05:14:08.868324-06:00"
+ },
+ {
+  "date": "2026-12-10",
+  "date_label": "December 10",
+  "location": "Stockholm",
+  "answer": "First Nobel Prizes are awarded in Stockholm, 1901",
+  "wiki_url": "https://en.wikipedia.org/wiki/Alfred_Nobel",
+  "title": "First Nobel Prizes",
+  "year": 1901,
+  "category": "science",
+  "image_prompt": "A grand Stockholm ceremony hall held in breathless silence, ten seconds before the first medals are presented: a formally dressed official stands at a velvet-draped table with medals and sealed certificates, his hand just reaching toward the foremost medal; rows of laureates and dignitaries in dark evening dress watch from below, chandeliers blazing overhead, one empty presentation chair awaiting its recipient. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "NOBEL PRIZES AWARDED IN STOCKHOLM",
+  "dispatch": "Stockholm, Dec. 11. The first prizes created by Alfred Nobel's will were presented here yesterday, five years after the inventor's death. Professor Wilhelm Conrad Röntgen received the physics award, while prizes also went to Jacobus van 't Hoff, Emil von Behring and Sully Prudhomme.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-10T05:14:44.198698-06:00"
  }
 ]

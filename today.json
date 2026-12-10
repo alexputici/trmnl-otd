@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T05:14:08.868324-06:00",
- "generated_at_epoch": 1796814848,
- "date": "2026-12-09",
- "date_label": "December 9",
- "location": "San Francisco",
+ "generated_at": "2026-12-10T05:14:44.198698-06:00",
+ "generated_at_epoch": 1796901284,
+ "date": "2026-12-10",
+ "date_label": "December 10",
+ "location": "Stockholm",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "Soviet Union dissolved by the Belovezha Accords, 1991",
-  "wiki_url": "https://en.wikipedia.org/wiki/Belovezha_Accords"
+  "answer": "Engelbart debuts the computer mouse, 1968",
+  "wiki_url": "https://en.wikipedia.org/wiki/Douglas_Engelbart"
  }
 }

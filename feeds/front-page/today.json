@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1796814848,
- "edition_date": "2026-12-09",
- "event_date_label": "December 8",
- "year": 1991,
- "location": "Belovezha Forest",
- "headline": "THREE REPUBLICS AGREE TO END SOVIET UNION",
- "dispatch": "Leaders of Belarus, Russia and Ukraine met at a hunting lodge in the Belovezha Forest and signed an agreement declaring that the Soviet Union no longer exists. The accord establishes a Commonwealth of Independent States among the three republics, subject to their legislatures.",
- "answer": "Soviet Union dissolved by the Belovezha Accords, 1991",
+ "generated_at_epoch": 1796901284,
+ "edition_date": "2026-12-10",
+ "event_date_label": "December 9",
+ "year": 1968,
+ "location": "San Francisco",
+ "headline": "NEW ELECTRONIC SYSTEM SHOWN TO SCIENTISTS",
+ "dispatch": "Douglas Engelbart yesterday demonstrated his NLS computer system before the Fall Joint Computer Conference in San Francisco. The presentation showed linked documents, shared screens and a small hand-operated pointing device that moved a marker on the display.",
+ "answer": "Engelbart debuts the computer mouse, 1968",
  "image_url": "",
  "first_run": false
 }
