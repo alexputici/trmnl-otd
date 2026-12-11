@@ -2718,5 +2718,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-10T05:14:44.198698-06:00"
+ },
+ {
+  "date": "2026-12-11",
+  "date_label": "December 11",
+  "location": "Taurus-Littrow",
+  "answer": "Apollo 17 lands on the Moon, 1972",
+  "wiki_url": "https://en.wikipedia.org/wiki/Apollo_17",
+  "title": "Apollo 17 moon landing",
+  "year": 1972,
+  "category": "science",
+  "image_prompt": "Ten seconds before touchdown on the Moon: a spidery lunar module hangs just above a boulder-strewn valley floor, its engine throwing a widening fan of pale dust beneath the landing feet; black sky, jagged distant lunar hills, and long hard shadows create a breathless final descent. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "APOLLO 17 LANDS MEN ON MOON",
+  "dispatch": "The lunar module Challenger settled in the Taurus-Littrow valley yesterday with Eugene Cernan and Harrison Schmitt aboard. Command pilot Ronald Evans remained in lunar orbit as the mission began the final scheduled Apollo exploration of the surface.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-11T05:14:15.286567-06:00"
  }
 ]

@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T05:14:44.198698-06:00",
- "generated_at_epoch": 1796901284,
- "date": "2026-12-10",
- "date_label": "December 10",
- "location": "Stockholm",
+ "generated_at": "2026-12-11T05:14:15.286567-06:00",
+ "generated_at_epoch": 1796987655,
+ "date": "2026-12-11",
+ "date_label": "December 11",
+ "location": "Taurus-Littrow",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "Engelbart debuts the computer mouse, 1968",
-  "wiki_url": "https://en.wikipedia.org/wiki/Douglas_Engelbart"
+  "answer": "First Nobel Prizes are awarded in Stockholm, 1901",
+  "wiki_url": "https://en.wikipedia.org/wiki/Alfred_Nobel"
  }
 }

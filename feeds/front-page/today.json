@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1796901284,
- "edition_date": "2026-12-10",
- "event_date_label": "December 9",
- "year": 1968,
- "location": "San Francisco",
- "headline": "NEW ELECTRONIC SYSTEM SHOWN TO SCIENTISTS",
- "dispatch": "Douglas Engelbart yesterday demonstrated his NLS computer system before the Fall Joint Computer Conference in San Francisco. The presentation showed linked documents, shared screens and a small hand-operated pointing device that moved a marker on the display.",
- "answer": "Engelbart debuts the computer mouse, 1968",
+ "generated_at_epoch": 1796987655,
+ "edition_date": "2026-12-11",
+ "event_date_label": "December 10",
+ "year": 1901,
+ "location": "Stockholm",
+ "headline": "NOBEL PRIZES AWARDED IN STOCKHOLM",
+ "dispatch": "Stockholm, Dec. 11. The first prizes created by Alfred Nobel's will were presented here yesterday, five years after the inventor's death. Professor Wilhelm Conrad Röntgen received the physics award, while prizes also went to Jacobus van 't Hoff, Emil von Behring and Sully Prudhomme.",
+ "answer": "First Nobel Prizes are awarded in Stockholm, 1901",
  "image_url": "",
  "first_run": false
 }
