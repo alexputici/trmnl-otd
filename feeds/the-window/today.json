@@ -1,15 +1,15 @@
 {
- "kind": "cooling",
- "headline": "The warm part leaves early.",
- "observation": "The temperature falls 12 degrees from now to 9 a.m..",
- "action": "Use the earlier hours. Carry the serious layer after 9 a.m..",
- "signal": "-12° · 9 a.m.",
- "current": 10,
+ "kind": "quiet",
+ "headline": "An ordinary day outside.",
+ "observation": "Nothing in the forecast is scarce enough to rearrange the day.",
+ "action": "Go when you want. The forecast makes no claim on you.",
+ "signal": "No rare window",
+ "current": 6,
  "high": 10,
  "low": 2,
- "aqi": 34,
+ "aqi": 37,
  "light": "8h 01m",
  "schema": 1,
- "generated_at_epoch": 1796937664,
+ "generated_at_epoch": 1796949823,
  "date": "2026-12-10"
 }
