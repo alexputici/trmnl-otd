@@ -1,11 +1,11 @@
 {
- "word": "decussate",
- "pronunciation": "dih-KUSS-it",
- "part_of_speech": "adjective; verb",
- "definition": "Arranged or crossing in an X-shaped pattern; especially, in botany, having opposite pairs of leaves set at right angles to the pair above or below. As a verb: to cross or mark with such a pattern.",
- "etymology": "It comes from Latin decussatus, “crossed,” from decussare. Behind that verb stands the decussis, a Roman coin worth ten asses and marked with an X—an apt little ancestor for a word about crossing lines.",
- "usage": "The stems bore decussate leaves, each green pair making a quiet X with the next.",
+ "word": "frumenty",
+ "pronunciation": "FRUH-men-tee",
+ "part_of_speech": "noun",
+ "definition": "A traditional dish of hulled wheat slowly cooked, often with milk, sweetening, and spices; especially associated with medieval English winter and feast-day tables.",
+ "etymology": "It arrived in Middle English as furmenty from Anglo-French furmenté, “made of wheat.” That word grew from froment, wheat, whose ancestor was Latin frumentum, “grain.”",
+ "usage": "For a December supper, she made frumenty with cream, raisins, and a generous grating of nutmeg.",
  "schema": 1,
- "generated_at_epoch": 1796899799,
- "date": "2026-12-10"
+ "generated_at_epoch": 1796986195,
+ "date": "2026-12-11"
 }

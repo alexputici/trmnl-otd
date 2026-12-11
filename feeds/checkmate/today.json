@@ -1,7 +1,7 @@
 {
  "image_url": "https://raw.githubusercontent.com/alexputici/trmnl-otd/main/feeds/checkmate/2026-12-11.png?v=982ca67fe7ac",
  "to_move": "White",
- "rating": 1970,
+ "rating": 1879,
  "moves_to_win": 2,
  "puzzle_url": "https://lichess.org/training/lagr7",
  "yesterday": {
@@ -9,6 +9,6 @@
   "rating": 1888
  },
  "schema": 1,
- "generated_at_epoch": 1796986114,
+ "generated_at_epoch": 1796986195,
  "date": "2026-12-11"
 }
