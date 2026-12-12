@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1796987655,
- "edition_date": "2026-12-11",
- "event_date_label": "December 10",
- "year": 1901,
- "location": "Stockholm",
- "headline": "NOBEL PRIZES AWARDED IN STOCKHOLM",
- "dispatch": "Stockholm, Dec. 11. The first prizes created by Alfred Nobel's will were presented here yesterday, five years after the inventor's death. Professor Wilhelm Conrad Röntgen received the physics award, while prizes also went to Jacobus van 't Hoff, Emil von Behring and Sully Prudhomme.",
- "answer": "First Nobel Prizes are awarded in Stockholm, 1901",
+ "generated_at_epoch": 1797073961,
+ "edition_date": "2026-12-12",
+ "event_date_label": "December 11",
+ "year": 1972,
+ "location": "Taurus-Littrow",
+ "headline": "APOLLO 17 LANDS MEN ON MOON",
+ "dispatch": "The lunar module Challenger settled in the Taurus-Littrow valley yesterday with Eugene Cernan and Harrison Schmitt aboard. Command pilot Ronald Evans remained in lunar orbit as the mission began the final scheduled Apollo exploration of the surface.",
+ "answer": "Apollo 17 lands on the Moon, 1972",
  "image_url": "",
  "first_run": false
 }

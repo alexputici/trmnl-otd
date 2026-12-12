@@ -2734,5 +2734,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-11T05:14:15.286567-06:00"
+ },
+ {
+  "date": "2026-12-12",
+  "date_label": "December 12",
+  "location": "Xi'an",
+  "answer": "Chiang Kai-shek is seized at Xi'an, 1936",
+  "wiki_url": "https://en.wikipedia.org/wiki/Republic_of_China_(1912%E2%80%931949)",
+  "title": "Chiang Kai-shek seized at Xi'an",
+  "year": 1936,
+  "category": "politics",
+  "image_prompt": "Pre-dawn at a mountain hot-springs residence, a startled Chinese general in nightclothes reaches toward an open window while armed uniformed soldiers rush through the shadowed courtyard below; a discarded slipper and overturned chair show the instant before the raid closes in, tense winter air and jagged hills beyond. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "GENERALISSIMO SEIZED BY SIAN TROOPS",
+  "dispatch": "Generalissimo Chiang Kai-shek was seized at the Huaqing hot springs near Sian by troops commanded by Marshal Chang Hsueh-liang. The captors have demanded that Nanking end its civil war and turn its forces against Japan; the whereabouts of the Generalissimo remain closely guarded.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-12T05:12:41.355247-06:00"
  }
 ]

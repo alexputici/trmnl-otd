@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T05:14:15.286567-06:00",
- "generated_at_epoch": 1796987655,
- "date": "2026-12-11",
- "date_label": "December 11",
- "location": "Taurus-Littrow",
+ "generated_at": "2026-12-12T05:12:41.355247-06:00",
+ "generated_at_epoch": 1797073961,
+ "date": "2026-12-12",
+ "date_label": "December 12",
+ "location": "Xi'an",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "First Nobel Prizes are awarded in Stockholm, 1901",
-  "wiki_url": "https://en.wikipedia.org/wiki/Alfred_Nobel"
+  "answer": "Apollo 17 lands on the Moon, 1972",
+  "wiki_url": "https://en.wikipedia.org/wiki/Apollo_17"
  }
 }
