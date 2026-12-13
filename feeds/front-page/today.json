@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1797073961,
- "edition_date": "2026-12-12",
- "event_date_label": "December 11",
- "year": 1972,
- "location": "Taurus-Littrow",
- "headline": "APOLLO 17 LANDS MEN ON MOON",
- "dispatch": "The lunar module Challenger settled in the Taurus-Littrow valley yesterday with Eugene Cernan and Harrison Schmitt aboard. Command pilot Ronald Evans remained in lunar orbit as the mission began the final scheduled Apollo exploration of the surface.",
- "answer": "Apollo 17 lands on the Moon, 1972",
+ "generated_at_epoch": 1797160389,
+ "edition_date": "2026-12-13",
+ "event_date_label": "December 12",
+ "year": 1936,
+ "location": "Xi'an",
+ "headline": "GENERALISSIMO SEIZED BY SIAN TROOPS",
+ "dispatch": "Generalissimo Chiang Kai-shek was seized at the Huaqing hot springs near Sian by troops commanded by Marshal Chang Hsueh-liang. The captors have demanded that Nanking end its civil war and turn its forces against Japan; the whereabouts of the Generalissimo remain closely guarded.",
+ "answer": "Chiang Kai-shek is seized at Xi'an, 1936",
  "image_url": "",
  "first_run": false
 }

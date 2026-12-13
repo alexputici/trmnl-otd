@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-12T05:12:41.355247-06:00",
- "generated_at_epoch": 1797073961,
- "date": "2026-12-12",
- "date_label": "December 12",
- "location": "Xi'an",
+ "generated_at": "2026-12-13T05:13:09.942016-06:00",
+ "generated_at_epoch": 1797160389,
+ "date": "2026-12-13",
+ "date_label": "December 13",
+ "location": "Plymouth",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "Apollo 17 lands on the Moon, 1972",
-  "wiki_url": "https://en.wikipedia.org/wiki/Apollo_17"
+  "answer": "Chiang Kai-shek is seized at Xi'an, 1936",
+  "wiki_url": "https://en.wikipedia.org/wiki/Republic_of_China_(1912%E2%80%931949)"
  }
 }

@@ -2750,5 +2750,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-12T05:12:41.355247-06:00"
+ },
+ {
+  "date": "2026-12-13",
+  "date_label": "December 13",
+  "location": "Plymouth",
+  "answer": "Francis Drake begins his circumnavigation, 1577",
+  "wiki_url": "https://en.wikipedia.org/wiki/Francis_Drake",
+  "title": "Drake's fleet sails",
+  "year": 1577,
+  "category": "exploration",
+  "image_prompt": "On a windswept English harbor quay, a determined Elizabethan sea captain in cloak stands at the rail of a large galleon as sailors cast off the last thick mooring rope; two smaller laden ships wait under taut square sails behind him, gulls wheel overhead, and the open western sea lies beyond. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "DRAKE'S FLEET SAILS WEST FROM PLYMOUTH",
+  "dispatch": "Captain Francis Drake's expedition sailed from Plymouth yesterday with five vessels and roughly 160 men. The fleet is bound first into the Atlantic on a tightly guarded voyage backed by Queen Elizabeth's court.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-13T05:13:09.942016-06:00"
  }
 ]
