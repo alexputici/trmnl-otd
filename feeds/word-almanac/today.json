@@ -1,11 +1,11 @@
 {
- "word": "snell",
- "pronunciation": "SNEL",
- "part_of_speech": "adjective",
- "definition": "Sharp, piercing, or brisk—especially of wind or cold; also quick and lively in older use.",
- "etymology": "Old English snell meant “quick, active, vigorous.” A sharp wind was understood as one that moved with force and speed; from that old liveliness grew the northern and Scots sense of a biting cold.",
- "usage": "A snell December wind sent everyone hurrying indoors.",
+ "word": "lucubration",
+ "pronunciation": "loo-kyoo-BRAY-shən",
+ "part_of_speech": "noun",
+ "definition": "Study, writing, or meditation carried on by lamplight; more broadly, a laborious piece of learned writing.",
+ "etymology": "From Latin lucubratio, “work by lamplight,” from lucubrare, “to work by lamp,” built on lucubrum, a lamp. The word preserves the image of scholarship burning late into the dark.",
+ "usage": "By Saint Lucy’s Day, when the northern afternoon seems to vanish at once, a little lucubration feels almost seasonal.",
  "schema": 1,
- "generated_at_epoch": 1797072571,
- "date": "2026-12-12"
+ "generated_at_epoch": 1797158988,
+ "date": "2026-12-13"
 }
