@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1797160389,
- "edition_date": "2026-12-13",
- "event_date_label": "December 12",
- "year": 1936,
- "location": "Xi'an",
- "headline": "GENERALISSIMO SEIZED BY SIAN TROOPS",
- "dispatch": "Generalissimo Chiang Kai-shek was seized at the Huaqing hot springs near Sian by troops commanded by Marshal Chang Hsueh-liang. The captors have demanded that Nanking end its civil war and turn its forces against Japan; the whereabouts of the Generalissimo remain closely guarded.",
- "answer": "Chiang Kai-shek is seized at Xi'an, 1936",
+ "generated_at_epoch": 1797246949,
+ "edition_date": "2026-12-14",
+ "event_date_label": "December 13",
+ "year": 1577,
+ "location": "Plymouth",
+ "headline": "DRAKE'S FLEET SAILS WEST FROM PLYMOUTH",
+ "dispatch": "Captain Francis Drake's expedition sailed from Plymouth yesterday with five vessels and roughly 160 men. The fleet is bound first into the Atlantic on a tightly guarded voyage backed by Queen Elizabeth's court.",
+ "answer": "Francis Drake begins his circumnavigation, 1577",
  "image_url": "",
  "first_run": false
 }

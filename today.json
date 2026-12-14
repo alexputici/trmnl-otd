@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-13T05:13:09.942016-06:00",
- "generated_at_epoch": 1797160389,
- "date": "2026-12-13",
- "date_label": "December 13",
- "location": "Plymouth",
+ "generated_at": "2026-12-14T05:15:49.492524-06:00",
+ "generated_at_epoch": 1797246949,
+ "date": "2026-12-14",
+ "date_label": "December 14",
+ "location": "South Pole",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "Chiang Kai-shek is seized at Xi'an, 1936",
-  "wiki_url": "https://en.wikipedia.org/wiki/Republic_of_China_(1912%E2%80%931949)"
+  "answer": "Francis Drake begins his circumnavigation, 1577",
+  "wiki_url": "https://en.wikipedia.org/wiki/Francis_Drake"
  }
 }

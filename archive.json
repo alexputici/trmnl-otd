@@ -2766,5 +2766,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-13T05:13:09.942016-06:00"
+ },
+ {
+  "date": "2026-12-14",
+  "date_label": "December 14",
+  "location": "South Pole",
+  "answer": "Amundsen reaches the South Pole, 1911",
+  "wiki_url": "https://en.wikipedia.org/wiki/Roald_Amundsen",
+  "title": "Amundsen reaches the South Pole",
+  "year": 1911,
+  "category": "exploration",
+  "image_prompt": "Five fur-clad polar explorers halt with their dog sledges on a windswept white plateau, their leader standing beside a surveying instrument with one boot lifted to step forward; a rolled flagstaff is held ready, dogs strain in harness, and an endless black-edged horizon surrounds them. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "NORWEGIANS REACH SOUTH POLE",
+  "dispatch": "Roald Amundsen and four Norwegian companions reached the geographical South Pole yesterday after driving their dog sledges across the Antarctic plateau. The party raised its national flag and left a tent and records at the site before beginning the return journey to their coastal base.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-14T05:15:49.492524-06:00"
  }
 ]
