@@ -4,12 +4,12 @@
  "observation": "Nothing in the forecast is scarce enough to rearrange the day.",
  "action": "Go when you want. The forecast makes no claim on you.",
  "signal": "No rare window",
- "current": -6,
+ "current": 2,
  "high": 4,
  "low": -6,
  "aqi": 35,
  "light": "7h 57m",
  "schema": 1,
- "generated_at_epoch": 1797261821,
+ "generated_at_epoch": 1797272659,
  "date": "2026-12-14"
 }
