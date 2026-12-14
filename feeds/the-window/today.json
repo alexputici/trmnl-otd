@@ -1,15 +1,15 @@
 {
- "kind": "warming",
- "headline": "A warm turn arrives.",
- "observation": "The temperature climbs 11 degrees from now to 4 p.m..",
- "action": "Trade the morning layer for the late afternoon.",
- "signal": "+11° · 4 p.m.",
+ "kind": "quiet",
+ "headline": "An ordinary day outside.",
+ "observation": "Nothing in the forecast is scarce enough to rearrange the day.",
+ "action": "Go when you want. The forecast makes no claim on you.",
+ "signal": "No rare window",
  "current": -6,
- "high": 5,
+ "high": 4,
  "low": -6,
  "aqi": 35,
  "light": "7h 57m",
  "schema": 1,
- "generated_at_epoch": 1797251426,
+ "generated_at_epoch": 1797261821,
  "date": "2026-12-14"
 }
