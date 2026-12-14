@@ -1,11 +1,11 @@
 {
- "word": "lucubration",
- "pronunciation": "loo-kyoo-BRAY-shən",
- "part_of_speech": "noun",
- "definition": "Study, writing, or meditation carried on by lamplight; more broadly, a laborious piece of learned writing.",
- "etymology": "From Latin lucubratio, “work by lamplight,” from lucubrare, “to work by lamp,” built on lucubrum, a lamp. The word preserves the image of scholarship burning late into the dark.",
- "usage": "By Saint Lucy’s Day, when the northern afternoon seems to vanish at once, a little lucubration feels almost seasonal.",
+ "word": "thole",
+ "pronunciation": "THOHL",
+ "part_of_speech": "verb",
+ "definition": "To endure, bear, or put up with, especially patiently.",
+ "etymology": "An old English survivor: Old English tholian meant “to endure.” Its kin lived on in Old Norse þola, while thole remained especially at home in Scots and northern English.",
+ "usage": "By mid-December, even the roses must thole the wind.",
  "schema": 1,
- "generated_at_epoch": 1797158988,
- "date": "2026-12-13"
+ "generated_at_epoch": 1797245357,
+ "date": "2026-12-14"
 }
