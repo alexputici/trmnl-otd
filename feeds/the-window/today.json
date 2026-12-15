@@ -1,15 +1,15 @@
 {
  "kind": "cooling",
  "headline": "The warm part leaves early.",
- "observation": "The temperature falls 11 degrees from now to 5 a.m..",
- "action": "Use the earlier hours. Carry the serious layer after 5 a.m..",
- "signal": "-11° · 5 a.m.",
+ "observation": "The temperature falls 11 degrees from now to 9 a.m..",
+ "action": "Use the earlier hours. Carry the serious layer after 9 a.m..",
+ "signal": "-11° · 9 a.m.",
  "current": 4,
  "high": 8,
  "low": -5,
- "aqi": 36,
+ "aqi": 38,
  "light": "7h 56m",
  "schema": 1,
- "generated_at_epoch": 1797359216,
+ "generated_at_epoch": 1797369722,
  "date": "2026-12-15"
 }
