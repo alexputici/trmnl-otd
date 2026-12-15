@@ -2782,5 +2782,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-14T05:15:49.492524-06:00"
+ },
+ {
+  "date": "2026-12-15",
+  "date_label": "December 15",
+  "location": "Atlanta",
+  "answer": "Gone With the Wind premieres in Atlanta, 1939",
+  "wiki_url": "https://en.wikipedia.org/wiki/Epic_film",
+  "title": "Gone With the Wind premiere",
+  "year": 1939,
+  "category": "art",
+  "image_prompt": "Inside a lavish 1930s picture palace, the great velvet curtain is just beginning to part above a glowing blank screen; a packed audience in evening dress leans forward as an orchestra conductor holds his baton suspended in the instant before the first note. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "ATLANTA ACCLAIMS GONE WITH THE WIND",
+  "dispatch": "ATLANTA, Dec. 16. Gone With the Wind, the screen version of Margaret Mitchell's novel, was premiered here last night before an audience of several thousand. Clark Gable, Vivien Leigh and other members of the cast attended the opening at the close of Atlanta's three-day celebration.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-15T05:15:10.267657-06:00"
  }
 ]

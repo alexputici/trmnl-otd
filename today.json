@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T05:15:49.492524-06:00",
- "generated_at_epoch": 1797246949,
- "date": "2026-12-14",
- "date_label": "December 14",
- "location": "South Pole",
+ "generated_at": "2026-12-15T05:15:10.267657-06:00",
+ "generated_at_epoch": 1797333310,
+ "date": "2026-12-15",
+ "date_label": "December 15",
+ "location": "Atlanta",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "Francis Drake begins his circumnavigation, 1577",
-  "wiki_url": "https://en.wikipedia.org/wiki/Francis_Drake"
+  "answer": "Amundsen reaches the South Pole, 1911",
+  "wiki_url": "https://en.wikipedia.org/wiki/Roald_Amundsen"
  }
 }
