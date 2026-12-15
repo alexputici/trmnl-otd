@@ -1,12 +1,12 @@
 {
- "phase": "Waxing Crescent",
- "glyph": "🌒",
- "illumination_pct": 26,
- "moon_age_days": 5.0,
+ "phase": "First Quarter",
+ "glyph": "🌓",
+ "illumination_pct": 36,
+ "moon_age_days": 6.0,
  "next_full": "Dec 23",
  "next_new": "Jan 7",
- "darkness": "dark skies",
+ "darkness": "some moonlight",
  "schema": 1,
- "generated_at_epoch": 1797245326,
- "date": "2026-12-14"
+ "generated_at_epoch": 1797331706,
+ "date": "2026-12-15"
 }
