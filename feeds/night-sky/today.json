@@ -1,12 +1,12 @@
 {
  "phase": "First Quarter",
  "glyph": "🌓",
- "illumination_pct": 36,
- "moon_age_days": 6.0,
+ "illumination_pct": 46,
+ "moon_age_days": 7.0,
  "next_full": "Dec 23",
  "next_new": "Jan 7",
  "darkness": "some moonlight",
  "schema": 1,
- "generated_at_epoch": 1797331706,
- "date": "2026-12-15"
+ "generated_at_epoch": 1797418097,
+ "date": "2026-12-16"
 }
