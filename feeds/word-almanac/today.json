@@ -1,11 +1,11 @@
 {
- "word": "sternutation",
- "pronunciation": "stur-nyoo-TAY-shən",
+ "word": "antiphon",
+ "pronunciation": "AN-tih-fon",
  "part_of_speech": "noun",
- "definition": "The act of sneezing; a sneeze.",
- "etymology": "It came through Latin sternutatio, from sternutare, “to sneeze.” The Romans heard a sneeze as something momentous enough to answer with a blessing; the word has kept that ceremonious little history in its syllables.",
- "usage": "A bout of sternutation announced the first truly cold morning of December.",
+ "definition": "A short verse or refrain, especially one sung before and after a psalm or canticle; more broadly, a responsive or answering utterance.",
+ "etymology": "It came through Latin antiphona from Greek antiphōnos, “sounding in reply,” formed from anti- (“against, in return”) and phōnē (“voice”). The word began as a musical answer and kept that call-and-response feeling.",
+ "usage": "December 16 traditionally opens the Great “O” Antiphons, a sequence of ancient Advent refrains beginning with “O Sapientia”—“O Wisdom.”",
  "schema": 1,
- "generated_at_epoch": 1797331773,
- "date": "2026-12-15"
+ "generated_at_epoch": 1797418140,
+ "date": "2026-12-16"
 }
