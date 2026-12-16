@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1797333310,
- "edition_date": "2026-12-15",
- "event_date_label": "December 14",
- "year": 1911,
- "location": "South Pole",
- "headline": "NORWEGIANS REACH SOUTH POLE",
- "dispatch": "Roald Amundsen and four Norwegian companions reached the geographical South Pole yesterday after driving their dog sledges across the Antarctic plateau. The party raised its national flag and left a tent and records at the site before beginning the return journey to their coastal base.",
- "answer": "Amundsen reaches the South Pole, 1911",
+ "generated_at_epoch": 1797419559,
+ "edition_date": "2026-12-16",
+ "event_date_label": "December 15",
+ "year": 1939,
+ "location": "Atlanta",
+ "headline": "ATLANTA ACCLAIMS GONE WITH THE WIND",
+ "dispatch": "ATLANTA, Dec. 16. Gone With the Wind, the screen version of Margaret Mitchell's novel, was premiered here last night before an audience of several thousand. Clark Gable, Vivien Leigh and other members of the cast attended the opening at the close of Atlanta's three-day celebration.",
+ "answer": "Gone With the Wind premieres in Atlanta, 1939",
  "image_url": "",
  "first_run": false
 }

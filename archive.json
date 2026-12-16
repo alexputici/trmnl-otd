@@ -2798,5 +2798,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-15T05:15:10.267657-06:00"
+ },
+ {
+  "date": "2026-12-16",
+  "date_label": "December 16",
+  "location": "London",
+  "answer": "Peter Rabbit is privately published, 1901",
+  "wiki_url": "https://en.wikipedia.org/wiki/Beatrix_Potter",
+  "title": "Peter Rabbit privately printed",
+  "year": 1901,
+  "category": "art",
+  "image_prompt": "A Victorian woman in a lamplit study pauses with her hand an inch above the first of many tiny freshly bound booklets stacked on a desk, a loose watercolor sketch of a mischievous rabbit beside them, twine parcels ready for dispatch, printing sheets and ink-stained tools around her; the instant before she sends her rejected story into the world. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "MISS POTTER ISSUES TALE OF PETER RABBIT",
+  "dispatch": "London, Dec. 17. Miss Beatrix Potter has issued at her own expense 250 copies of a small illustrated animal tale after publishers declined it. The book follows a young rabbit who slips into a gardener's vegetable patch, and its author has overseen the little volume's production herself.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-16T05:12:39.548593-06:00"
  }
 ]

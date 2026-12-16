@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-15T05:15:10.267657-06:00",
- "generated_at_epoch": 1797333310,
- "date": "2026-12-15",
- "date_label": "December 15",
- "location": "Atlanta",
+ "generated_at": "2026-12-16T05:12:39.548593-06:00",
+ "generated_at_epoch": 1797419559,
+ "date": "2026-12-16",
+ "date_label": "December 16",
+ "location": "London",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "Amundsen reaches the South Pole, 1911",
-  "wiki_url": "https://en.wikipedia.org/wiki/Roald_Amundsen"
+  "answer": "Gone With the Wind premieres in Atlanta, 1939",
+  "wiki_url": "https://en.wikipedia.org/wiki/Epic_film"
  }
 }
