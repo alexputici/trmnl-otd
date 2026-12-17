@@ -1,11 +1,11 @@
 {
- "word": "antiphon",
- "pronunciation": "AN-tih-fon",
- "part_of_speech": "noun",
- "definition": "A short verse or refrain, especially one sung before and after a psalm or canticle; more broadly, a responsive or answering utterance.",
- "etymology": "It came through Latin antiphona from Greek antiphōnos, “sounding in reply,” formed from anti- (“against, in return”) and phōnē (“voice”). The word began as a musical answer and kept that call-and-response feeling.",
- "usage": "December 16 traditionally opens the Great “O” Antiphons, a sequence of ancient Advent refrains beginning with “O Sapientia”—“O Wisdom.”",
+ "word": "sapiential",
+ "pronunciation": "say-pee-EN-shəl",
+ "part_of_speech": "adjective",
+ "definition": "Of or concerning wisdom; especially, relating to writings that explore how one ought to live.",
+ "etymology": "It comes through Late Latin sapientialis, from sapientia, “wisdom.” Behind it is sapere, a verb that first meant “to taste” and came to mean “to be wise”: wisdom as a discerning palate for life.",
+ "usage": "December 17 begins the traditional sequence of the O Antiphons with O Sapientia—“O Wisdom”—making sapiential a particularly fitting word for the day.",
  "schema": 1,
- "generated_at_epoch": 1797418140,
- "date": "2026-12-16"
+ "generated_at_epoch": 1797504551,
+ "date": "2026-12-17"
 }
