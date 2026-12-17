@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-16T05:12:39.548593-06:00",
- "generated_at_epoch": 1797419559,
- "date": "2026-12-16",
- "date_label": "December 16",
- "location": "London",
+ "generated_at": "2026-12-17T05:11:38.057763-06:00",
+ "generated_at_epoch": 1797505898,
+ "date": "2026-12-17",
+ "date_label": "December 17",
+ "location": "Kaunas",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "Gone With the Wind premieres in Atlanta, 1939",
-  "wiki_url": "https://en.wikipedia.org/wiki/Epic_film"
+  "answer": "Peter Rabbit is privately published, 1901",
+  "wiki_url": "https://en.wikipedia.org/wiki/Beatrix_Potter"
  }
 }

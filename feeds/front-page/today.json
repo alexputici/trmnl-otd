@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1797419559,
- "edition_date": "2026-12-16",
- "event_date_label": "December 15",
- "year": 1939,
- "location": "Atlanta",
- "headline": "ATLANTA ACCLAIMS GONE WITH THE WIND",
- "dispatch": "ATLANTA, Dec. 16. Gone With the Wind, the screen version of Margaret Mitchell's novel, was premiered here last night before an audience of several thousand. Clark Gable, Vivien Leigh and other members of the cast attended the opening at the close of Atlanta's three-day celebration.",
- "answer": "Gone With the Wind premieres in Atlanta, 1939",
+ "generated_at_epoch": 1797505898,
+ "edition_date": "2026-12-17",
+ "event_date_label": "December 16",
+ "year": 1901,
+ "location": "London",
+ "headline": "MISS POTTER ISSUES TALE OF PETER RABBIT",
+ "dispatch": "London, Dec. 17. Miss Beatrix Potter has issued at her own expense 250 copies of a small illustrated animal tale after publishers declined it. The book follows a young rabbit who slips into a gardener's vegetable patch, and its author has overseen the little volume's production herself.",
+ "answer": "Peter Rabbit is privately published, 1901",
  "image_url": "",
  "first_run": false
 }

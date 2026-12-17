@@ -2814,5 +2814,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-16T05:12:39.548593-06:00"
+ },
+ {
+  "date": "2026-12-17",
+  "date_label": "December 17",
+  "location": "Kaunas",
+  "answer": "Lithuanian army ousts President Grinius, 1926",
+  "wiki_url": "https://en.wikipedia.org/wiki/1926_Lithuanian_coup_d'%C3%A9tat",
+  "title": "Lithuanian coup in Kaunas",
+  "year": 1926,
+  "category": "politics",
+  "image_prompt": "Ten seconds before dawn action, a tense column of Lithuanian infantry and an armored car wait in a snowy Kaunas street before a grand government building, officers poised at the gate, a lone sentry turning toward them, shutters still dark, breath clouding in the winter air. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "ARMY SEIZES KAUNAS; GRINIUS GOVERNMENT OVERTHROWN",
+  "dispatch": "KAUNAS, Dec. 18. Army officers seized key points in the capital overnight and overthrew the elected government of President Kazys Grinius. Supporters of Antanas Smetona now control the movement, while the fate of the parliamentary order remains in doubt.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-17T05:11:38.057763-06:00"
  }
 ]
