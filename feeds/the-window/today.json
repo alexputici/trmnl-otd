@@ -1,15 +1,15 @@
 {
- "kind": "severe-weather",
- "headline": "The wind is the weather.",
- "observation": "Gusts near 74 km/h are forecast around 1 p.m..",
- "action": "Choose a sheltered route and check warnings before heading far.",
- "signal": "Gusts 74",
- "current": 3,
- "high": 5,
+ "kind": "cooling",
+ "headline": "The warm part leaves early.",
+ "observation": "The temperature falls 12 degrees from now to 5 a.m..",
+ "action": "Use the earlier hours. Carry the serious layer after 5 a.m..",
+ "signal": "-12° · 5 a.m.",
+ "current": 5,
+ "high": 7,
  "low": -5,
  "aqi": 31,
  "light": "7h 55m",
  "schema": 1,
- "generated_at_epoch": 1797618050,
+ "generated_at_epoch": 1797628722,
  "date": "2026-12-18"
 }
