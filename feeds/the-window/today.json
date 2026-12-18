@@ -1,15 +1,15 @@
 {
- "kind": "severe-weather",
- "headline": "The wind is the weather.",
- "observation": "Gusts near 81 km/h are forecast around 1 p.m..",
- "action": "Choose a sheltered route and check warnings before heading far.",
- "signal": "Gusts 81",
- "current": 0,
- "high": 5,
+ "kind": "quiet",
+ "headline": "An ordinary day outside.",
+ "observation": "Nothing in the forecast is scarce enough to rearrange the day.",
+ "action": "Go when you want. The forecast makes no claim on you.",
+ "signal": "No rare window",
+ "current": -1,
+ "high": 4,
  "low": -5,
  "aqi": 32,
  "light": "7h 55m",
  "schema": 1,
- "generated_at_epoch": 1797590943,
+ "generated_at_epoch": 1797596566,
  "date": "2026-12-18"
 }
