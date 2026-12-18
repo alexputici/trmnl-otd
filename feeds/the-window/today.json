@@ -1,15 +1,15 @@
 {
- "kind": "quiet",
- "headline": "An ordinary day outside.",
- "observation": "Nothing in the forecast is scarce enough to rearrange the day.",
- "action": "Go when you want. The forecast makes no claim on you.",
- "signal": "No rare window",
- "current": 1,
+ "kind": "severe-weather",
+ "headline": "The wind is the weather.",
+ "observation": "Gusts near 74 km/h are forecast around 1 p.m..",
+ "action": "Choose a sheltered route and check warnings before heading far.",
+ "signal": "Gusts 74",
+ "current": -3,
  "high": 6,
  "low": -4,
- "aqi": 41,
+ "aqi": 36,
  "light": "7h 55m",
  "schema": 1,
- "generated_at_epoch": 1797554079,
+ "generated_at_epoch": 1797564001,
  "date": "2026-12-17"
 }
