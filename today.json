@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T05:11:38.057763-06:00",
- "generated_at_epoch": 1797505898,
- "date": "2026-12-17",
- "date_label": "December 17",
- "location": "Kaunas",
+ "generated_at": "2026-12-18T05:11:06.684614-06:00",
+ "generated_at_epoch": 1797592266,
+ "date": "2026-12-18",
+ "date_label": "December 18",
+ "location": "Chicago Stadium",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "Peter Rabbit is privately published, 1901",
-  "wiki_url": "https://en.wikipedia.org/wiki/Beatrix_Potter"
+  "answer": "Lithuanian army ousts President Grinius, 1926",
+  "wiki_url": "https://en.wikipedia.org/wiki/1926_Lithuanian_coup_d'%C3%A9tat"
  }
 }

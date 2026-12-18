@@ -2830,5 +2830,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-17T05:11:38.057763-06:00"
+ },
+ {
+  "date": "2026-12-18",
+  "date_label": "December 18",
+  "location": "Chicago Stadium",
+  "answer": "Bears win the NFL's first playoff game, 1932",
+  "wiki_url": "https://en.wikipedia.org/wiki/Chicago_Stadium",
+  "title": "First NFL playoff",
+  "year": 1932,
+  "category": "sport",
+  "image_prompt": "Ten seconds before the opening snap on an improvised indoor gridiron, two American football lines crouch low on a short dirt field, the center gripping the ball while the quarterback waits behind him; packed grandstands loom through smoky arena light, every player taut with anticipation. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "BEARS BEAT SPARTANS IN FIRST PRO PLAYOFF",
+  "dispatch": "CHICAGO, Dec. 19. The Chicago Bears defeated the Portsmouth Spartans, 9 to 0, in a special National Football League playoff played indoors at Chicago Stadium. Bad weather forced the clubs onto a shortened field, where Bronko Nagurski's disputed touchdown pass helped settle the league championship.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-18T05:11:06.684614-06:00"
  }
 ]

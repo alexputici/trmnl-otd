@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1797505898,
- "edition_date": "2026-12-17",
- "event_date_label": "December 16",
- "year": 1901,
- "location": "London",
- "headline": "MISS POTTER ISSUES TALE OF PETER RABBIT",
- "dispatch": "London, Dec. 17. Miss Beatrix Potter has issued at her own expense 250 copies of a small illustrated animal tale after publishers declined it. The book follows a young rabbit who slips into a gardener's vegetable patch, and its author has overseen the little volume's production herself.",
- "answer": "Peter Rabbit is privately published, 1901",
+ "generated_at_epoch": 1797592266,
+ "edition_date": "2026-12-18",
+ "event_date_label": "December 17",
+ "year": 1926,
+ "location": "Kaunas",
+ "headline": "ARMY SEIZES KAUNAS; GRINIUS GOVERNMENT OVERTHROWN",
+ "dispatch": "KAUNAS, Dec. 18. Army officers seized key points in the capital overnight and overthrew the elected government of President Kazys Grinius. Supporters of Antanas Smetona now control the movement, while the fate of the parliamentary order remains in doubt.",
+ "answer": "Lithuanian army ousts President Grinius, 1926",
  "image_url": "",
  "first_run": false
 }
