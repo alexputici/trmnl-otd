@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1797592266,
- "edition_date": "2026-12-18",
- "event_date_label": "December 17",
- "year": 1926,
- "location": "Kaunas",
- "headline": "ARMY SEIZES KAUNAS; GRINIUS GOVERNMENT OVERTHROWN",
- "dispatch": "KAUNAS, Dec. 18. Army officers seized key points in the capital overnight and overthrew the elected government of President Kazys Grinius. Supporters of Antanas Smetona now control the movement, while the fate of the parliamentary order remains in doubt.",
- "answer": "Lithuanian army ousts President Grinius, 1926",
+ "generated_at_epoch": 1797678589,
+ "edition_date": "2026-12-19",
+ "event_date_label": "December 18",
+ "year": 1932,
+ "location": "Chicago Stadium",
+ "headline": "BEARS BEAT SPARTANS IN FIRST PRO PLAYOFF",
+ "dispatch": "CHICAGO, Dec. 19. The Chicago Bears defeated the Portsmouth Spartans, 9 to 0, in a special National Football League playoff played indoors at Chicago Stadium. Bad weather forced the clubs onto a shortened field, where Bronko Nagurski's disputed touchdown pass helped settle the league championship.",
+ "answer": "Bears win the NFL's first playoff game, 1932",
  "image_url": "",
  "first_run": false
 }

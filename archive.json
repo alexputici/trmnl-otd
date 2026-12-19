@@ -2846,5 +2846,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-18T05:11:06.684614-06:00"
+ },
+ {
+  "date": "2026-12-19",
+  "date_label": "December 19",
+  "location": "Philadelphia",
+  "answer": "Thomas Paine publishes The American Crisis, 1776",
+  "wiki_url": "https://en.wikipedia.org/wiki/Thomas_Paine",
+  "title": "Paine readies The American Crisis",
+  "year": 1776,
+  "category": "politics",
+  "image_prompt": "Inside a cramped colonial print shop, a determined pamphleteer stands beside a hand-operated wooden press, his hand hovering above a freshly printed sheet; an ink-stained compositor freezes beside trays of metal type while a bundled messenger waits at the open door, tense lamplight and deep shadows, no readable marks on paper. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "PAINE ISSUES THE AMERICAN CRISIS",
+  "dispatch": "Thomas Paine's new pamphlet, The American Crisis, was issued in Philadelphia yesterday as the Continental cause faces its bleak winter. Its opening appeal to Americans is expected to circulate among troops and civilians alike.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-19T05:09:49.450884-06:00"
  }
 ]

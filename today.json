@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-18T05:11:06.684614-06:00",
- "generated_at_epoch": 1797592266,
- "date": "2026-12-18",
- "date_label": "December 18",
- "location": "Chicago Stadium",
+ "generated_at": "2026-12-19T05:09:49.450884-06:00",
+ "generated_at_epoch": 1797678589,
+ "date": "2026-12-19",
+ "date_label": "December 19",
+ "location": "Philadelphia",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "Lithuanian army ousts President Grinius, 1926",
-  "wiki_url": "https://en.wikipedia.org/wiki/1926_Lithuanian_coup_d'%C3%A9tat"
+  "answer": "Bears win the NFL's first playoff game, 1932",
+  "wiki_url": "https://en.wikipedia.org/wiki/Chicago_Stadium"
  }
 }
