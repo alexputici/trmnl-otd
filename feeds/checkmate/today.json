@@ -1,14 +1,14 @@
 {
- "image_url": "https://raw.githubusercontent.com/alexputici/trmnl-otd/main/feeds/checkmate/2026-12-18.png?v=1b19956e0b8f",
+ "image_url": "https://raw.githubusercontent.com/alexputici/trmnl-otd/main/feeds/checkmate/2026-12-19.png?v=8ec6a5fbdff1",
  "to_move": "White",
- "rating": 2054,
+ "rating": 1883,
  "moves_to_win": 3,
- "puzzle_url": "https://lichess.org/training/m2UGt",
+ "puzzle_url": "https://lichess.org/training/TpQ6K",
  "yesterday": {
-  "solution": "Rh4+ Rh5 Be3+ Kh7 Rxh5#",
-  "rating": 1926
+  "solution": "Qd7+ Rxd7 Rxh8+ Rd8 Rdxd8#",
+  "rating": 2054
  },
  "schema": 1,
- "generated_at_epoch": 1797590943,
- "date": "2026-12-18"
+ "generated_at_epoch": 1797677280,
+ "date": "2026-12-19"
 }
