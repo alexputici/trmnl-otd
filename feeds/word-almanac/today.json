@@ -1,11 +1,11 @@
 {
- "word": "feria",
- "pronunciation": "FEER-ee-uh",
- "part_of_speech": "noun",
- "definition": "In an ecclesiastical calendar, a weekday that is not a feast day; also, a weekday generally.",
- "etymology": "English borrowed it from Latin feria, usually plural feriae, meaning “days of religious observance” or “holidays.” In church calendars, the name for sacred days of rest came to mark the ordinary weekdays between feasts.",
- "usage": "December 18 falls among Advent’s privileged ferias, when the liturgy turns toward Christmas with particular expectancy.",
+ "word": "wassail",
+ "pronunciation": "WAH-səl",
+ "part_of_speech": "noun; verb",
+ "definition": "A festive drink or convivial toast, especially one offered in Christmas-season caroling; also, to celebrate or greet with such a toast.",
+ "etymology": "It began as the Old Norse blessing ves heill, “be healthy.” English speakers heard the cheer as a single word and eventually made wassail the name of both the toast and the merry drinking around it.",
+ "usage": "The choir came wassailing through the frosty lane, their lanterns bobbing like small stars.",
  "schema": 1,
- "generated_at_epoch": 1797590943,
- "date": "2026-12-18"
+ "generated_at_epoch": 1797677331,
+ "date": "2026-12-19"
 }
