@@ -1,11 +1,11 @@
 {
- "kp_now": 1.0,
- "kp_max_tonight": 3.33,
- "verdict": "Possible",
- "advice": "low on the northern horizon",
- "scale_pct": 37,
+ "kp_now": 3.67,
+ "kp_max_tonight": 5.0,
+ "verdict": "Aurora likely",
+ "advice": "look north, maybe overhead",
+ "scale_pct": 56,
  "moon_note": "bright moon",
  "schema": 1,
- "generated_at_epoch": 1797677280,
- "date": "2026-12-19"
+ "generated_at_epoch": 1797763671,
+ "date": "2026-12-20"
 }
