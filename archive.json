@@ -2862,5 +2862,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-19T05:09:49.450884-06:00"
+ },
+ {
+  "date": "2026-12-20",
+  "date_label": "December 20",
+  "location": "Arco, Idaho",
+  "answer": "EBR-I generates nuclear electricity, 1951",
+  "wiki_url": "https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_I",
+  "title": "First nuclear power lights bulbs",
+  "year": 1951,
+  "category": "science",
+  "image_prompt": "Inside a stark early atomic reactor control room, technicians in white shirts lean toward a bank of analog dials as a cable runs from the humming experimental apparatus to four small glass bulbs, still dark but poised to flare; one hand hovers inches above a heavy switch, tense faces lit only by instrument lamps. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "ATOM PLANT YIELDS ELECTRIC CURRENT",
+  "dispatch": "Engineers at Experimental Breeder Reactor I near Arco have drawn electric power from their reactor, lighting four 200-watt bulbs. The Idaho experiment is the first operating nuclear plant to generate electricity.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-20T05:09:44.627633-06:00"
  }
 ]

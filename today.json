@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T05:09:49.450884-06:00",
- "generated_at_epoch": 1797678589,
- "date": "2026-12-19",
- "date_label": "December 19",
- "location": "Philadelphia",
+ "generated_at": "2026-12-20T05:09:44.627633-06:00",
+ "generated_at_epoch": 1797764984,
+ "date": "2026-12-20",
+ "date_label": "December 20",
+ "location": "Arco, Idaho",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "Bears win the NFL's first playoff game, 1932",
-  "wiki_url": "https://en.wikipedia.org/wiki/Chicago_Stadium"
+  "answer": "Thomas Paine publishes The American Crisis, 1776",
+  "wiki_url": "https://en.wikipedia.org/wiki/Thomas_Paine"
  }
 }

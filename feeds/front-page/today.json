@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1797678589,
- "edition_date": "2026-12-19",
- "event_date_label": "December 18",
- "year": 1932,
- "location": "Chicago Stadium",
- "headline": "BEARS BEAT SPARTANS IN FIRST PRO PLAYOFF",
- "dispatch": "CHICAGO, Dec. 19. The Chicago Bears defeated the Portsmouth Spartans, 9 to 0, in a special National Football League playoff played indoors at Chicago Stadium. Bad weather forced the clubs onto a shortened field, where Bronko Nagurski's disputed touchdown pass helped settle the league championship.",
- "answer": "Bears win the NFL's first playoff game, 1932",
+ "generated_at_epoch": 1797764984,
+ "edition_date": "2026-12-20",
+ "event_date_label": "December 19",
+ "year": 1776,
+ "location": "Philadelphia",
+ "headline": "PAINE ISSUES THE AMERICAN CRISIS",
+ "dispatch": "Thomas Paine's new pamphlet, The American Crisis, was issued in Philadelphia yesterday as the Continental cause faces its bleak winter. Its opening appeal to Americans is expected to circulate among troops and civilians alike.",
+ "answer": "Thomas Paine publishes The American Crisis, 1776",
  "image_url": "",
  "first_run": false
 }
