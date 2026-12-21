@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-20T05:09:44.627633-06:00",
- "generated_at_epoch": 1797764984,
- "date": "2026-12-20",
- "date_label": "December 20",
- "location": "Arco, Idaho",
+ "generated_at": "2026-12-21T05:12:24.401496-06:00",
+ "generated_at_epoch": 1797851544,
+ "date": "2026-12-21",
+ "date_label": "December 21",
+ "location": "Portsmouth",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "Thomas Paine publishes The American Crisis, 1776",
-  "wiki_url": "https://en.wikipedia.org/wiki/Thomas_Paine"
+  "answer": "EBR-I generates nuclear electricity, 1951",
+  "wiki_url": "https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_I"
  }
 }

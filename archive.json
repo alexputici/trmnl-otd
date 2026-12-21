@@ -2878,5 +2878,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-20T05:09:44.627633-06:00"
+ },
+ {
+  "date": "2026-12-21",
+  "date_label": "December 21",
+  "location": "Portsmouth",
+  "answer": "HMS Challenger sails on its oceanographic voyage, 1872",
+  "wiki_url": "https://en.wikipedia.org/wiki/HMS_Challenger_(1858)",
+  "title": "HMS Challenger departs",
+  "year": 1872,
+  "category": "exploration",
+  "image_prompt": "A three-masted Royal Navy sailing ship lies poised at the harbor mouth, its sails newly unfurled and canvas snapping in a hard winter breeze; a sailor hauls the last gangplank clear while officers on deck look toward the open sea, dockside figures waving from the quay, the ship held for one tense instant before departure. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "H.M.S. CHALLENGER SAILS ON SCIENTIFIC CRUISE",
+  "dispatch": "Portsmouth, Dec. 21. H.M.S. Challenger has departed with naval officers and scientific men for an extended voyage of sounding and observation. The vessel will examine the depths, waters and natural life of distant seas.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-21T05:12:24.401496-06:00"
  }
 ]
