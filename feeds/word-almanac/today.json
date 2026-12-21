@@ -1,11 +1,11 @@
 {
- "word": "epagomenal",
- "pronunciation": "ep-uh-GOM-uh-nəl",
+ "word": "brumous",
+ "pronunciation": "BROO-muhs",
  "part_of_speech": "adjective",
- "definition": "Added to complete a calendar period; especially, designating an extra day or days inserted to make a year come out even.",
- "etymology": "From Greek epagomenos, “brought in besides,” from epagein: epi, “upon,” plus agein, “to lead.” The word imagines the calendar ushering in a few necessary extra days at the end of its procession.",
- "usage": "As the year narrows toward its close, the epagomenal days feel like a small antechamber between one calendar and the next.",
+ "definition": "Wintry; misty or foggy, especially with the dim chill of winter.",
+ "etymology": "From Latin bruma, “winter” and specifically the winter solstice—the year’s shortest day—probably shortened from brevima dies, “shortest day.” English turned that solstitial word into an adjective for winter’s murk.",
+ "usage": "The brumous afternoon seemed to swallow the road a field ahead.",
  "schema": 1,
- "generated_at_epoch": 1797763738,
- "date": "2026-12-20"
+ "generated_at_epoch": 1797850158,
+ "date": "2026-12-21"
 }
