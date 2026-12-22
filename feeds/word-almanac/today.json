@@ -1,11 +1,11 @@
 {
- "word": "brumous",
- "pronunciation": "BROO-muhs",
- "part_of_speech": "adjective",
- "definition": "Wintry; misty or foggy, especially with the dim chill of winter.",
- "etymology": "From Latin bruma, “winter” and specifically the winter solstice—the year’s shortest day—probably shortened from brevima dies, “shortest day.” English turned that solstitial word into an adjective for winter’s murk.",
- "usage": "The brumous afternoon seemed to swallow the road a field ahead.",
+ "word": "apricity",
+ "pronunciation": "ay-PRIS-ih-tee",
+ "part_of_speech": "noun",
+ "definition": "The warmth of the sun in winter; the gentle heat felt on the skin when sunlight falls on a cold day.",
+ "etymology": "From Latin apricus, meaning exposed to the sun or sun-warmed, itself likely rooted in aperire, to open — as if the sun opens itself to you. The English word was recorded by lexicographer Henry Cockeram in 1623 and then, like a cat in a window, quietly dozed off into disuse.",
+ "usage": "She stepped outside after the solstice dawn and stood still in the apricity, letting it do what a scarf cannot.",
  "schema": 1,
- "generated_at_epoch": 1797850158,
- "date": "2026-12-21"
+ "generated_at_epoch": 1797936477,
+ "date": "2026-12-22"
 }
