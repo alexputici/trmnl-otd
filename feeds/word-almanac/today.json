@@ -1,11 +1,11 @@
 {
- "word": "apricity",
- "pronunciation": "ay-PRIS-ih-tee",
+ "word": "hibernaculum",
+ "pronunciation": "hy-bur-NAK-yuh-lum",
  "part_of_speech": "noun",
- "definition": "The warmth of the sun in winter; the gentle heat felt on the skin when sunlight falls on a cold day.",
- "etymology": "From Latin apricus, meaning exposed to the sun or sun-warmed, itself likely rooted in aperire, to open — as if the sun opens itself to you. The English word was recorded by lexicographer Henry Cockeram in 1623 and then, like a cat in a window, quietly dozed off into disuse.",
- "usage": "She stepped outside after the solstice dawn and stood still in the apricity, letting it do what a scarf cannot.",
+ "definition": "A shelter or protected place in which an animal spends the winter, especially while dormant or hibernating.",
+ "etymology": "It began in Latin as hibernaculum, “winter quarters,” formed from hibernare, “to spend the winter.” The word first suggested a soldier’s cold-season encampment before English naturalists gave it to bats, snakes, and other wintering creatures.",
+ "usage": "The old limestone mine is an important hibernaculum for several species of bat.",
  "schema": 1,
- "generated_at_epoch": 1797936477,
+ "generated_at_epoch": 1797936535,
  "date": "2026-12-22"
 }
