@@ -2894,5 +2894,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-21T05:12:24.401496-06:00"
+ },
+ {
+  "date": "2026-12-22",
+  "date_label": "December 22",
+  "location": "Kabul",
+  "answer": "Hamid Karzai takes Afghan power, 2001",
+  "wiki_url": "https://en.wikipedia.org/wiki/Burhanuddin_Rabbani",
+  "title": "Karzai takes Afghan power",
+  "year": 2001,
+  "category": "politics",
+  "image_prompt": "Inside a guarded presidential palace chamber, an elderly turbaned statesman stands at a broad desk with his hand poised above a plain ceremonial folder, while a younger man in a traditional cloak waits opposite him; armed guards hold still by tall shuttered windows, and a tense cluster of officials watches the transfer about to occur. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "KARZAI ASSUMES AFGHAN AUTHORITY IN KABUL",
+  "dispatch": "KABUL, Dec. 23. Burhanuddin Rabbani yesterday transferred authority to the Afghan interim administration headed by Hamid Karzai. The handover placed the new government in charge in the capital after the Northern Alliance had held Kabul following the Taliban retreat.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-22T05:11:33.038256-06:00"
  }
 ]

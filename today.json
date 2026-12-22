@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-21T05:12:24.401496-06:00",
- "generated_at_epoch": 1797851544,
- "date": "2026-12-21",
- "date_label": "December 21",
- "location": "Portsmouth",
+ "generated_at": "2026-12-22T05:11:33.038256-06:00",
+ "generated_at_epoch": 1797937893,
+ "date": "2026-12-22",
+ "date_label": "December 22",
+ "location": "Kabul",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "EBR-I generates nuclear electricity, 1951",
-  "wiki_url": "https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_I"
+  "answer": "HMS Challenger sails on its oceanographic voyage, 1872",
+  "wiki_url": "https://en.wikipedia.org/wiki/HMS_Challenger_(1858)"
  }
 }
