@@ -1,11 +1,11 @@
 {
- "word": "hibernaculum",
- "pronunciation": "hy-bur-NAK-yuh-lum",
+ "word": "nychthemeron",
+ "pronunciation": "nik-THEEM-uh-ron",
  "part_of_speech": "noun",
- "definition": "A shelter or protected place in which an animal spends the winter, especially while dormant or hibernating.",
- "etymology": "It began in Latin as hibernaculum, “winter quarters,” formed from hibernare, “to spend the winter.” The word first suggested a soldier’s cold-season encampment before English naturalists gave it to bats, snakes, and other wintering creatures.",
- "usage": "The old limestone mine is an important hibernaculum for several species of bat.",
+ "definition": "A full period of twenty-four hours, comprising one complete day and night together; the natural unit of a day reckoned as an indivisible whole rather than as separate light and dark halves.",
+ "etymology": "From Greek nyx, nyktos, meaning night, joined to hemera, meaning day. The Greeks needed a single word for the full cycle because their calendar reckoned days from sunset to sunset, making night and day inseparable partners rather than sequential strangers. The compound entered Late Latin and occasional English scientific prose but never quite settled into common use, which is precisely its charm.",
+ "usage": "On the longest nights of the year, when darkness outweighs light by several hours, the word nychthemeron is a small comfort: a reminder that whatever the proportion, night and day form one indivisible nychthemeron, and the balance will soon begin to tip the other way.",
  "schema": 1,
- "generated_at_epoch": 1797936535,
- "date": "2026-12-22"
+ "generated_at_epoch": 1798022872,
+ "date": "2026-12-23"
 }
