@@ -1,11 +1,11 @@
 {
- "word": "nychthemeron",
- "pronunciation": "nik-THEEM-uh-ron",
+ "word": "pervigilium",
+ "pronunciation": "per-vih-JIL-ee-um",
  "part_of_speech": "noun",
- "definition": "A full period of twenty-four hours, comprising one complete day and night together; the natural unit of a day reckoned as an indivisible whole rather than as separate light and dark halves.",
- "etymology": "From Greek nyx, nyktos, meaning night, joined to hemera, meaning day. The Greeks needed a single word for the full cycle because their calendar reckoned days from sunset to sunset, making night and day inseparable partners rather than sequential strangers. The compound entered Late Latin and occasional English scientific prose but never quite settled into common use, which is precisely its charm.",
- "usage": "On the longest nights of the year, when darkness outweighs light by several hours, the word nychthemeron is a small comfort: a reminder that whatever the proportion, night and day form one indivisible nychthemeron, and the balance will soon begin to tip the other way.",
+ "definition": "An all-night vigil; especially, a watch or festival kept through the night.",
+ "etymology": "From Latin pervigilium, “a night-long watch,” built from per- (“through”) and vigilia (“wakefulness, watch”). The word carries the sense of staying awake all the way through the dark.",
+ "usage": "The house settled into a cheerful pervigilium of last-minute wrapping, candlelight, and talk that outlasted midnight.",
  "schema": 1,
- "generated_at_epoch": 1798022872,
+ "generated_at_epoch": 1798022946,
  "date": "2026-12-23"
 }
