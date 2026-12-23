@@ -2910,5 +2910,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-22T05:11:33.038256-06:00"
+ },
+ {
+  "date": "2026-12-23",
+  "date_label": "December 23",
+  "location": "Annapolis",
+  "answer": "George Washington resigns his command, 1783",
+  "wiki_url": "https://en.wikipedia.org/wiki/George_Washington",
+  "title": "Washington resigns his command",
+  "year": 1783,
+  "category": "politics",
+  "image_prompt": "Inside a candlelit colonial state house, a tall, solemn general in dress uniform stands before seated delegates, his gloved hand hovering just above a folded military commission on a table; officers and civilians hold their breath, quill pens, tall windows, and a few flags framing the tense instant before he gives up power. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "GEN. WASHINGTON RESIGNS HIS COMMISSION AT ANNAPOLIS",
+  "dispatch": "Gen. George Washington yesterday surrendered his commission as commander in chief before Congress at the Maryland State House in Annapolis. The victorious Continental Army now passes from his command as the peace with Britain takes hold.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-23T05:11:35.063129-06:00"
  }
 ]
