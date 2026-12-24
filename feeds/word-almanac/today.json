@@ -1,11 +1,11 @@
 {
- "word": "glogg",
- "pronunciation": "GLUHG (rhymes with 'slug')",
+ "word": "réveillon",
+ "pronunciation": "ray-vay-YON",
  "part_of_speech": "noun",
- "definition": "A hot spiced wine punch, typically fortified with spirits and enriched with raisins and blanched almonds, served as a warming drink during winter festivities.",
- "etymology": "From Swedish glögg, itself a contraction of glödgat vin, meaning 'glowing wine' — from glöda, to glow or ember. The image is of wine brought to the temperature of a banked fire, the same root that gives English 'glow.' Scandinavian sailors and traders carried the drink south and west, and wherever long winter nights prevailed, it found welcome.",
- "usage": "She ladled the glogg into small ceramic cups, the cardamom and clove rising in a curl of steam that smelled, she thought, like the inside of a very old and contented church.",
+ "definition": "A festive late-night meal or gathering held on Christmas Eve (or, in some traditions, New Year’s Eve).",
+ "etymology": "Borrowed from French réveillon, meaning a waking or awakening. It grew from réveiller, “to wake”: a feast so late and lively that it keeps the household awake into the holy day.",
+ "usage": "After midnight Mass, they returned for a modest réveillon of soup, bread, and mulled wine.",
  "schema": 1,
- "generated_at_epoch": 1798109282,
+ "generated_at_epoch": 1798109375,
  "date": "2026-12-24"
 }

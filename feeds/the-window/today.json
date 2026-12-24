@@ -4,12 +4,12 @@
  "observation": "A 100% moon meets open sky from 3-9 a.m..",
  "action": "Take the long look during 3-9 a.m.. No telescope required.",
  "signal": "3-9 a.m.",
- "current": -10,
- "high": 3,
+ "current": -7,
+ "high": 2,
  "low": -11,
  "aqi": 52,
  "light": "7h 55m",
  "schema": 1,
- "generated_at_epoch": 1798103973,
+ "generated_at_epoch": 1798109375,
  "date": "2026-12-24"
 }
