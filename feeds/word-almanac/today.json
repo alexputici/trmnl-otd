@@ -1,11 +1,11 @@
 {
- "word": "pervigilium",
- "pronunciation": "per-vih-JIL-ee-um",
+ "word": "glogg",
+ "pronunciation": "GLUHG (rhymes with 'slug')",
  "part_of_speech": "noun",
- "definition": "An all-night vigil; especially, a watch or festival kept through the night.",
- "etymology": "From Latin pervigilium, “a night-long watch,” built from per- (“through”) and vigilia (“wakefulness, watch”). The word carries the sense of staying awake all the way through the dark.",
- "usage": "The house settled into a cheerful pervigilium of last-minute wrapping, candlelight, and talk that outlasted midnight.",
+ "definition": "A hot spiced wine punch, typically fortified with spirits and enriched with raisins and blanched almonds, served as a warming drink during winter festivities.",
+ "etymology": "From Swedish glögg, itself a contraction of glödgat vin, meaning 'glowing wine' — from glöda, to glow or ember. The image is of wine brought to the temperature of a banked fire, the same root that gives English 'glow.' Scandinavian sailors and traders carried the drink south and west, and wherever long winter nights prevailed, it found welcome.",
+ "usage": "She ladled the glogg into small ceramic cups, the cardamom and clove rising in a curl of steam that smelled, she thought, like the inside of a very old and contented church.",
  "schema": 1,
- "generated_at_epoch": 1798022946,
- "date": "2026-12-23"
+ "generated_at_epoch": 1798109282,
+ "date": "2026-12-24"
 }
