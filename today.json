@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-23T05:11:35.063129-06:00",
- "generated_at_epoch": 1798024295,
- "date": "2026-12-23",
- "date_label": "December 23",
- "location": "Annapolis",
+ "generated_at": "2026-12-24T05:11:25.261750-06:00",
+ "generated_at_epoch": 1798110685,
+ "date": "2026-12-24",
+ "date_label": "December 24",
+ "location": "West Point",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "Hamid Karzai takes Afghan power, 2001",
-  "wiki_url": "https://en.wikipedia.org/wiki/Burhanuddin_Rabbani"
+  "answer": "George Washington resigns his command, 1783",
+  "wiki_url": "https://en.wikipedia.org/wiki/George_Washington"
  }
 }

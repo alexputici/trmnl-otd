@@ -2926,5 +2926,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-23T05:11:35.063129-06:00"
+ },
+ {
+  "date": "2026-12-24",
+  "date_label": "December 24",
+  "location": "West Point",
+  "answer": "West Point's Eggnog Riot erupts, 1826",
+  "wiki_url": "https://en.wikipedia.org/wiki/United_States_Military_Academy",
+  "title": "West Point Eggnog Riot",
+  "year": 1826,
+  "category": "other",
+  "image_prompt": "Christmas Eve inside a 19th-century military academy barracks mess hall: a huge punch bowl steams on a long table, a nervous young cadet tips a hidden whiskey bottle toward it while fellow cadets clutch cups and glance toward an approaching officer at the doorway; overturned chairs, candlelight, and tightly held anticipation in the instant before disorder breaks out. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "CADETS RIOT OVER CHRISTMAS EGGNOG AT WEST POINT",
+  "dispatch": "A Christmas Eve drinking party at the United States Military Academy broke into violence after cadets added smuggled whiskey to their eggnog. Officers restored order in the barracks, and the affair is expected to bring courts-martial for a number of the young men.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-24T05:11:25.261750-06:00"
  }
 ]
