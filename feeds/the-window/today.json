@@ -1,15 +1,15 @@
 {
- "kind": "cooling",
- "headline": "The warm part leaves early.",
- "observation": "The temperature falls 12 degrees from now to 9 a.m..",
- "action": "Use the earlier hours. Carry the serious layer after 9 a.m..",
- "signal": "-12° · 9 a.m.",
- "current": 3,
+ "kind": "full-moon",
+ "headline": "The full moon gets a clear hour.",
+ "observation": "A 99% moon meets open sky from 7-9 a.m..",
+ "action": "Take the long look during 7-9 a.m.. No telescope required.",
+ "signal": "7-9 a.m.",
+ "current": -1,
  "high": 4,
  "low": -11,
- "aqi": 52,
+ "aqi": 53,
  "light": "7h 55m",
  "schema": 1,
- "generated_at_epoch": 1798147123,
+ "generated_at_epoch": 1798158928,
  "date": "2026-12-24"
 }
