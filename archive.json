@@ -2942,5 +2942,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-24T05:11:25.261750-06:00"
+ },
+ {
+  "date": "2026-12-25",
+  "date_label": "December 25",
+  "location": "Rome",
+  "answer": "Charlemagne is crowned emperor in Rome, 800",
+  "wiki_url": "https://en.wikipedia.org/wiki/Rome",
+  "title": "Charlemagne awaits imperial crown",
+  "year": 800,
+  "category": "politics",
+  "image_prompt": "Inside a vast early medieval basilica on Christmas morning, a powerful Frankish king kneels before the altar in a heavy cloak, unaware that the pope standing directly behind him has raised a jeweled crown just above his bowed head; clergy clutch candles and a dense crowd leans forward in suspense. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "POPE SETS IMPERIAL CROWN UPON FRANKISH KING",
+  "dispatch": "Rome, Dec. 26. Pope Leo III yesterday placed an imperial crown upon the head of the Frankish king Charles in St. Peter's. The rite, held at the Christmas mass, proclaimed him Imperator Augustus and established a western rival to the emperor at Constantinople.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-25T05:10:52.212801-06:00"
  }
 ]

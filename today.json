@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-24T05:11:25.261750-06:00",
- "generated_at_epoch": 1798110685,
- "date": "2026-12-24",
- "date_label": "December 24",
- "location": "West Point",
+ "generated_at": "2026-12-25T05:10:52.212801-06:00",
+ "generated_at_epoch": 1798197052,
+ "date": "2026-12-25",
+ "date_label": "December 25",
+ "location": "Rome",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "George Washington resigns his command, 1783",
-  "wiki_url": "https://en.wikipedia.org/wiki/George_Washington"
+  "answer": "West Point's Eggnog Riot erupts, 1826",
+  "wiki_url": "https://en.wikipedia.org/wiki/United_States_Military_Academy"
  }
 }
