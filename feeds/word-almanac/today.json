@@ -1,11 +1,11 @@
 {
- "word": "Yule",
- "pronunciation": "YOOL",
- "part_of_speech": "noun",
- "definition": "Christmas, especially the season or its older, festive, midwinter character.",
- "etymology": "Old English had geol for a midwinter feast or month, kin to Old Norse jól. Christianity made the old seasonal name its own; the word’s deeper Germanic ancestry remains uncertain.",
- "usage": "By Yule, the whole house smelled of fir, wax, and oranges.",
+ "word": "hodden",
+ "pronunciation": "HOD-en",
+ "part_of_speech": "noun / adjective",
+ "definition": "A coarse, undyed woollen cloth woven from the natural fleece; often used attributively to describe something plain, homespun, or of humble rural character.",
+ "etymology": "From Scots and northern English dialect, attested from the sixteenth century. The word's precise root is uncertain, but it likely shares ancestry with the verb 'hod,' meaning to carry or bundle, suggesting cloth that was simply bundled off the loom without further treatment. 'Hodden grey,' the most familiar compound, names the soft, unbleached grey produced when black and white fleeces are carded together — the working person's cloth, unstained by dye or pretension.",
+ "usage": "The day after the feasting, when the guests have gone and the house exhales its long breath, there is a particular comfort in hodden things — the plain blanket, the undressed wood, the unadorned morning.",
  "schema": 1,
- "generated_at_epoch": 1798195849,
- "date": "2026-12-25"
+ "generated_at_epoch": 1798282089,
+ "date": "2026-12-26"
 }

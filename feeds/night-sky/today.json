@@ -1,12 +1,12 @@
 {
- "phase": "Full Moon",
- "glyph": "🌕",
- "illumination_pct": 98,
- "moon_age_days": 16.0,
+ "phase": "Waning Gibbous",
+ "glyph": "🌖",
+ "illumination_pct": 94,
+ "moon_age_days": 17.0,
  "next_full": "Jan 22",
  "next_new": "Jan 7",
  "darkness": "bright moon",
  "schema": 1,
- "generated_at_epoch": 1798195733,
- "date": "2026-12-25"
+ "generated_at_epoch": 1798282089,
+ "date": "2026-12-26"
 }

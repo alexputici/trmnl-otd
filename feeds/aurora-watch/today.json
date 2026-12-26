@@ -1,11 +1,11 @@
 {
- "kp_now": 2.67,
- "kp_max_tonight": 3.0,
+ "kp_now": 2.0,
+ "kp_max_tonight": 3.67,
  "verdict": "Possible",
  "advice": "low on the northern horizon",
- "scale_pct": 33,
+ "scale_pct": 41,
  "moon_note": "bright moon",
  "schema": 1,
- "generated_at_epoch": 1798195733,
- "date": "2026-12-25"
+ "generated_at_epoch": 1798282089,
+ "date": "2026-12-26"
 }
