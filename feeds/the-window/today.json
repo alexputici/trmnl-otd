@@ -1,15 +1,15 @@
 {
  "kind": "full-moon",
  "headline": "The full moon gets a clear hour.",
- "observation": "A 95% moon meets open sky from 11 p.m.-2 a.m..",
- "action": "Take the long look during 11 p.m.-2 a.m.. No telescope required.",
- "signal": "11 p.m.-2 a.m.",
- "current": -6,
- "high": -3,
- "low": -10,
+ "observation": "A 95% moon meets open sky from 1-3 a.m..",
+ "action": "Take the long look during 1-3 a.m.. No telescope required.",
+ "signal": "1-3 a.m.",
+ "current": -3,
+ "high": -2,
+ "low": -9,
  "aqi": 39,
  "light": "7h 55m",
  "schema": 1,
- "generated_at_epoch": 1798266287,
+ "generated_at_epoch": 1798276726,
  "date": "2026-12-26"
 }
