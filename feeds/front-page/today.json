@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1798197052,
- "edition_date": "2026-12-25",
- "event_date_label": "December 24",
- "year": 1826,
- "location": "West Point",
- "headline": "CADETS RIOT OVER CHRISTMAS EGGNOG AT WEST POINT",
- "dispatch": "A Christmas Eve drinking party at the United States Military Academy broke into violence after cadets added smuggled whiskey to their eggnog. Officers restored order in the barracks, and the affair is expected to bring courts-martial for a number of the young men.",
- "answer": "West Point's Eggnog Riot erupts, 1826",
+ "generated_at_epoch": 1798283402,
+ "edition_date": "2026-12-26",
+ "event_date_label": "December 25",
+ "year": 800,
+ "location": "Rome",
+ "headline": "POPE SETS IMPERIAL CROWN UPON FRANKISH KING",
+ "dispatch": "Rome, Dec. 26. Pope Leo III yesterday placed an imperial crown upon the head of the Frankish king Charles in St. Peter's. The rite, held at the Christmas mass, proclaimed him Imperator Augustus and established a western rival to the emperor at Constantinople.",
+ "answer": "Charlemagne is crowned emperor in Rome, 800",
  "image_url": "",
  "first_run": false
 }

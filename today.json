@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-25T05:10:52.212801-06:00",
- "generated_at_epoch": 1798197052,
- "date": "2026-12-25",
- "date_label": "December 25",
- "location": "Rome",
+ "generated_at": "2026-12-26T05:10:02.464173-06:00",
+ "generated_at_epoch": 1798283402,
+ "date": "2026-12-26",
+ "date_label": "December 26",
+ "location": "Delaware River",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "West Point's Eggnog Riot erupts, 1826",
-  "wiki_url": "https://en.wikipedia.org/wiki/United_States_Military_Academy"
+  "answer": "Charlemagne is crowned emperor in Rome, 800",
+  "wiki_url": "https://en.wikipedia.org/wiki/Rome"
  }
 }

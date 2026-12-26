@@ -2958,5 +2958,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-25T05:10:52.212801-06:00"
+ },
+ {
+  "date": "2026-12-26",
+  "date_label": "December 26",
+  "location": "Delaware River",
+  "answer": "Washington crosses Delaware to attack Trenton, 1776",
+  "wiki_url": "https://en.wikipedia.org/wiki/American_Revolutionary_War",
+  "title": "Washington crosses the Delaware",
+  "year": 1776,
+  "category": "politics",
+  "image_prompt": "Ten seconds before departure on a freezing moonlit river, a determined colonial general stands in the stern of a crowded wooden ferry boat, one gloved hand raised as oarsmen brace against jagged floating ice; bundled soldiers clutch muskets and a folded flag, while more shadowy boats wait along the snowy bank. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "WASHINGTON'S ARMY CROSSES DELAWARE; TRENTON TAKEN",
+  "dispatch": "General Washington's Continental troops crossed the ice-choked Delaware overnight and struck the Hessian garrison at Trenton on Dec. 26. The surprise attack brought the town under American control, with roughly 900 Hessians taken prisoner and military stores seized.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-26T05:10:02.464173-06:00"
  }
 ]
