@@ -1,15 +1,15 @@
 {
- "kind": "aurora",
- "headline": "The north has a real opening.",
- "observation": "Kp 4 meets 1% cloud near 9 p.m..",
- "action": "Step outside during 8-10 p.m. and look north.",
- "signal": "Kp 4",
+ "kind": "full-moon",
+ "headline": "The full moon gets a clear hour.",
+ "observation": "A 96% moon meets open sky from 11 p.m.-2 a.m..",
+ "action": "Take the long look during 11 p.m.-2 a.m.. No telescope required.",
+ "signal": "11 p.m.-2 a.m.",
  "current": -4,
  "high": 0,
  "low": -8,
  "aqi": 39,
  "light": "7h 55m",
  "schema": 1,
- "generated_at_epoch": 1798245326,
+ "generated_at_epoch": 1798255174,
  "date": "2026-12-25"
 }
