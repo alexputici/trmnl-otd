@@ -2974,5 +2974,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-26T05:10:02.464173-06:00"
+ },
+ {
+  "date": "2026-12-27",
+  "date_label": "December 27",
+  "location": "Plymouth",
+  "answer": "HMS Beagle sails with Charles Darwin, 1831",
+  "wiki_url": "https://en.wikipedia.org/wiki/HMS_Beagle",
+  "title": "Beagle departs Plymouth",
+  "year": 1831,
+  "category": "exploration",
+  "image_prompt": "A taut three-masted survey ship lies at a Plymouth quay at dawn, her sails half-raised and rigging pulled tight in a cold offshore wind; a young naturalist with a notebook stands near the rail while sailors strain at the last mooring hawser, just before it is cast free. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "BEAGLE SAILS FOR SOUTH AMERICAN SURVEY",
+  "dispatch": "HMS Beagle cleared Plymouth yesterday on a surveying voyage to South America under Capt. Robert FitzRoy. Among those aboard is Charles Darwin, a young naturalist invited to collect specimens and observations during the expedition.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-27T05:11:37.985061-06:00"
  }
 ]

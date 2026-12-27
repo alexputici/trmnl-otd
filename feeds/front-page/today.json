@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1798283402,
- "edition_date": "2026-12-26",
- "event_date_label": "December 25",
- "year": 800,
- "location": "Rome",
- "headline": "POPE SETS IMPERIAL CROWN UPON FRANKISH KING",
- "dispatch": "Rome, Dec. 26. Pope Leo III yesterday placed an imperial crown upon the head of the Frankish king Charles in St. Peter's. The rite, held at the Christmas mass, proclaimed him Imperator Augustus and established a western rival to the emperor at Constantinople.",
- "answer": "Charlemagne is crowned emperor in Rome, 800",
+ "generated_at_epoch": 1798369897,
+ "edition_date": "2026-12-27",
+ "event_date_label": "December 26",
+ "year": 1776,
+ "location": "Delaware River",
+ "headline": "WASHINGTON'S ARMY CROSSES DELAWARE; TRENTON TAKEN",
+ "dispatch": "General Washington's Continental troops crossed the ice-choked Delaware overnight and struck the Hessian garrison at Trenton on Dec. 26. The surprise attack brought the town under American control, with roughly 900 Hessians taken prisoner and military stores seized.",
+ "answer": "Washington crosses Delaware to attack Trenton, 1776",
  "image_url": "",
  "first_run": false
 }

@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-26T05:10:02.464173-06:00",
- "generated_at_epoch": 1798283402,
- "date": "2026-12-26",
- "date_label": "December 26",
- "location": "Delaware River",
+ "generated_at": "2026-12-27T05:11:37.985061-06:00",
+ "generated_at_epoch": 1798369897,
+ "date": "2026-12-27",
+ "date_label": "December 27",
+ "location": "Plymouth",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "Charlemagne is crowned emperor in Rome, 800",
-  "wiki_url": "https://en.wikipedia.org/wiki/Rome"
+  "answer": "Washington crosses Delaware to attack Trenton, 1776",
+  "wiki_url": "https://en.wikipedia.org/wiki/American_Revolutionary_War"
  }
 }
