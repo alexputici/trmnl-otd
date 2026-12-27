@@ -1,11 +1,11 @@
 {
- "word": "strenna",
- "pronunciation": "STREE-nuh",
- "part_of_speech": "noun",
- "definition": "A token gift given for luck, especially at the New Year.",
- "etymology": "It comes from Latin strēna, first an auspicious omen and then a New Year’s present. Romans linked the custom to Strenia, a Sabine goddess of good fortune—though the word’s deeper origin remains uncertain.",
- "usage": "The little book was meant as a strenna: modest in price, but rich in goodwill.",
+ "word": "natalitious",
+ "pronunciation": "nay-tal-ISH-us",
+ "part_of_speech": "adjective",
+ "definition": "Of or pertaining to a birthday or birth; belonging to the day or season of one's nativity.",
+ "etymology": "From Latin natalitius, itself from natalis, meaning of or belonging to birth, which derives from natus, born, the past participle of nasci, to be born. Roman writers used natalitius for the festivities surrounding a birthday, and the word carried that festive warmth into later Latin and occasional English use.",
+ "usage": "December 27 falls within that natalitious cluster of days when the year itself seems newborn — the old sun barely strengthened, yet unmistakably turned, and households still bright with the candlelight of a season that celebrated exactly that: a birth.",
  "schema": 1,
- "generated_at_epoch": 1798282140,
- "date": "2026-12-26"
+ "generated_at_epoch": 1798368490,
+ "date": "2026-12-27"
 }
