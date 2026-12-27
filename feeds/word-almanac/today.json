@@ -1,11 +1,11 @@
 {
- "word": "natalitious",
- "pronunciation": "nay-tal-ISH-us",
- "part_of_speech": "adjective",
- "definition": "Of or pertaining to a birthday or birth; belonging to the day or season of one's nativity.",
- "etymology": "From Latin natalitius, itself from natalis, meaning of or belonging to birth, which derives from natus, born, the past participle of nasci, to be born. Roman writers used natalitius for the festivities surrounding a birthday, and the word carried that festive warmth into later Latin and occasional English use.",
- "usage": "December 27 falls within that natalitious cluster of days when the year itself seems newborn — the old sun barely strengthened, yet unmistakably turned, and households still bright with the candlelight of a season that celebrated exactly that: a birth.",
+ "word": "sennight",
+ "pronunciation": "SEN-nyt",
+ "part_of_speech": "noun",
+ "definition": "A period of seven days and nights; a week.",
+ "etymology": "Old English counted time in nights: seofon nihta meant “seven nights.” It was gradually compressed into sennight, a sibling of fortnight.",
+ "usage": "“A sennight after Christmas, the last of the year begins to feel close.”",
  "schema": 1,
- "generated_at_epoch": 1798368490,
+ "generated_at_epoch": 1798368539,
  "date": "2026-12-27"
 }
