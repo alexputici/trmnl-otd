@@ -1,11 +1,11 @@
 {
- "word": "supervacaneous",
- "pronunciation": "soo-per-vuh-KAY-nee-us",
- "part_of_speech": "adjective",
- "definition": "More than needless; superfluous to the point of being entirely without purpose or use, adding nothing to what already exists or has already been said.",
- "etymology": "From Latin supervacaneus, built on super (over, beyond) and vacare (to be empty or idle) — the same root that gives us vacation. Roman rhetoricians reached for it when they wanted to say that an argument did not merely fail but was not even worth the breath it cost.",
- "usage": "The days between Christmas and New Year invite the word naturally: the supervacaneous meetings scheduled for this week, the duplicate resolutions, the fifth viewing of a film one has already memorized — all of it pleasantly, guiltlessly supervacaneous.",
+ "word": "Childermas",
+ "pronunciation": "CHIL-der-mas",
+ "part_of_speech": "noun",
+ "definition": "The Feast of the Holy Innocents, observed in Western Christian calendars on December 28; traditionally a day of solemn remembrance for the children slain by Herod in the Gospel of Matthew.",
+ "etymology": "It joins an old plural form, childer (“children”), to Mass. The word preserves a small linguistic relic: childer was once an ordinary plural alongside children.",
+ "usage": "December 28 is Childermas, a feast day whose grave history once shaped quiet local customs and, in some places, a holiday from work.",
  "schema": 1,
- "generated_at_epoch": 1798454882,
+ "generated_at_epoch": 1798454951,
  "date": "2026-12-28"
 }
