@@ -1,12 +1,12 @@
 {
  "today": {
+  "date": "2026-12-28",
+  "solution": "Qxd2 exd2 Ng6+ Kh7 Nxe7",
+  "rating": 1746
+ },
+ "previous": {
   "date": "2026-12-27",
   "solution": "Bd3 c4 Re2#",
   "rating": 1904
- },
- "previous": {
-  "date": "2026-12-26",
-  "solution": "Rxg7+ Kh8 Rg8+ Kxg8 Ne7#",
-  "rating": 2124
  }
 }
