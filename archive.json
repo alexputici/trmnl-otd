@@ -2990,5 +2990,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-27T05:11:37.985061-06:00"
+ },
+ {
+  "date": "2026-12-28",
+  "date_label": "December 28",
+  "location": "Florence",
+  "answer": "Galileo notes Neptune as a fixed star, 1612",
+  "wiki_url": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+  "title": "Galileo spots Neptune",
+  "year": 1612,
+  "category": "science",
+  "image_prompt": "A cold clear winter night on a Florentine villa terrace, an early seventeenth-century Italian astronomer leans toward a long brass telescope aimed at brilliant Jupiter, one hand poised above an open star chart with a quill, while a tiny unexplained point of light hangs beside the planet; an oil lamp throws sharp shadows across scientific instruments, tense stillness before the observation is written down. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "GALILEO CHARTS STRANGE NEW STAR BESIDE JUPITER",
+  "dispatch": "Florence, Dec. 29. Signor Galileo Galilei has marked a faint, unmoving point beside Jupiter in his nightly observations. The Tuscan astronomer entered it among the fixed stars, unaware that the object is the distant planet later called Neptune.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-28T05:12:14.484581-06:00"
  }
 ]

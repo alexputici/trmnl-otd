@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-27T05:11:37.985061-06:00",
- "generated_at_epoch": 1798369897,
- "date": "2026-12-27",
- "date_label": "December 27",
- "location": "Plymouth",
+ "generated_at": "2026-12-28T05:12:14.484581-06:00",
+ "generated_at_epoch": 1798456334,
+ "date": "2026-12-28",
+ "date_label": "December 28",
+ "location": "Florence",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "Washington crosses Delaware to attack Trenton, 1776",
-  "wiki_url": "https://en.wikipedia.org/wiki/American_Revolutionary_War"
+  "answer": "HMS Beagle sails with Charles Darwin, 1831",
+  "wiki_url": "https://en.wikipedia.org/wiki/HMS_Beagle"
  }
 }

@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1798369897,
- "edition_date": "2026-12-27",
- "event_date_label": "December 26",
- "year": 1776,
- "location": "Delaware River",
- "headline": "WASHINGTON'S ARMY CROSSES DELAWARE; TRENTON TAKEN",
- "dispatch": "General Washington's Continental troops crossed the ice-choked Delaware overnight and struck the Hessian garrison at Trenton on Dec. 26. The surprise attack brought the town under American control, with roughly 900 Hessians taken prisoner and military stores seized.",
- "answer": "Washington crosses Delaware to attack Trenton, 1776",
+ "generated_at_epoch": 1798456334,
+ "edition_date": "2026-12-28",
+ "event_date_label": "December 27",
+ "year": 1831,
+ "location": "Plymouth",
+ "headline": "BEAGLE SAILS FOR SOUTH AMERICAN SURVEY",
+ "dispatch": "HMS Beagle cleared Plymouth yesterday on a surveying voyage to South America under Capt. Robert FitzRoy. Among those aboard is Charles Darwin, a young naturalist invited to collect specimens and observations during the expedition.",
+ "answer": "HMS Beagle sails with Charles Darwin, 1831",
  "image_url": "",
  "first_run": false
 }
