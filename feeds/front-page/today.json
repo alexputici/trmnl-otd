@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1798456334,
- "edition_date": "2026-12-28",
- "event_date_label": "December 27",
- "year": 1831,
- "location": "Plymouth",
- "headline": "BEAGLE SAILS FOR SOUTH AMERICAN SURVEY",
- "dispatch": "HMS Beagle cleared Plymouth yesterday on a surveying voyage to South America under Capt. Robert FitzRoy. Among those aboard is Charles Darwin, a young naturalist invited to collect specimens and observations during the expedition.",
- "answer": "HMS Beagle sails with Charles Darwin, 1831",
+ "generated_at_epoch": 1798542688,
+ "edition_date": "2026-12-29",
+ "event_date_label": "December 28",
+ "year": 1612,
+ "location": "Florence",
+ "headline": "GALILEO CHARTS STRANGE NEW STAR BESIDE JUPITER",
+ "dispatch": "Florence, Dec. 29. Signor Galileo Galilei has marked a faint, unmoving point beside Jupiter in his nightly observations. The Tuscan astronomer entered it among the fixed stars, unaware that the object is the distant planet later called Neptune.",
+ "answer": "Galileo notes Neptune as a fixed star, 1612",
  "image_url": "",
  "first_run": false
 }

@@ -3006,5 +3006,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-28T05:12:14.484581-06:00"
+ },
+ {
+  "date": "2026-12-29",
+  "date_label": "December 29",
+  "location": "Ashtabula, Ohio",
+  "answer": "Train plunges in Ashtabula bridge collapse, 1876",
+  "wiki_url": "https://en.wikipedia.org/wiki/Ashtabula_River_railroad_disaster",
+  "title": "Ashtabula bridge collapse",
+  "year": 1876,
+  "category": "disaster",
+  "image_prompt": "A winter night passenger locomotive, its headlamp blazing, bears down on the center of a high iron railway bridge above a black river; directly beneath its front wheels, a fractured truss twists apart and a shower of bolts and splinters hangs in the air, while bundled passengers glow faintly behind carriage windows and snow-covered spectators on the bank look up in alarm. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "RAILWAY BRIDGE FALLS WITH PASSENGER TRAIN",
+  "dispatch": "ASHTABULA, Ohio, Dec. 30. A Lake Shore and Michigan Southern passenger train plunged through the bridge over the Ashtabula River last night as its iron truss gave way. Ninety-two persons were killed and 64 injured; wrecked cars caught fire in the riverbed.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-29T05:11:28.920983-06:00"
  }
 ]

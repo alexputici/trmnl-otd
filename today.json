@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-28T05:12:14.484581-06:00",
- "generated_at_epoch": 1798456334,
- "date": "2026-12-28",
- "date_label": "December 28",
- "location": "Florence",
+ "generated_at": "2026-12-29T05:11:28.920983-06:00",
+ "generated_at_epoch": 1798542688,
+ "date": "2026-12-29",
+ "date_label": "December 29",
+ "location": "Ashtabula, Ohio",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "HMS Beagle sails with Charles Darwin, 1831",
-  "wiki_url": "https://en.wikipedia.org/wiki/HMS_Beagle"
+  "answer": "Galileo notes Neptune as a fixed star, 1612",
+  "wiki_url": "https://en.wikipedia.org/wiki/Galileo_Galilei"
  }
 }
