@@ -1,11 +1,11 @@
 {
- "word": "Childermas",
- "pronunciation": "CHIL-der-mas",
- "part_of_speech": "noun",
- "definition": "The Feast of the Holy Innocents, observed in Western Christian calendars on December 28; traditionally a day of solemn remembrance for the children slain by Herod in the Gospel of Matthew.",
- "etymology": "It joins an old plural form, childer (“children”), to Mass. The word preserves a small linguistic relic: childer was once an ordinary plural alongside children.",
- "usage": "December 28 is Childermas, a feast day whose grave history once shaped quiet local customs and, in some places, a holiday from work.",
+ "word": "interlunar",
+ "pronunciation": "in-ter-LOO-nar",
+ "part_of_speech": "adjective",
+ "definition": "Of or belonging to the period between the old moon and the new, when the moon is invisible in the night sky; hence, belonging to a time of darkness, obscurity, or hidden transition.",
+ "etymology": "From Latin inter, meaning between, and luna, the moon. The Romans personified Luna as the moon goddess, and her monthly disappearance — that blank gap before the crescent reappeared — was felt as an absence in the world. Milton used the word in Samson Agonistes to evoke Samson's sightless, suspended condition: interlunar cave. The word carries that same sense of being tucked inside a pause the world has not yet noticed.",
+ "usage": "These late December days between Christmas and New Year feel genuinely interlunar — the old month not quite gone, the new year not yet arrived, the whole world idling in a cave of its own making.",
  "schema": 1,
- "generated_at_epoch": 1798454951,
- "date": "2026-12-28"
+ "generated_at_epoch": 1798541300,
+ "date": "2026-12-29"
 }

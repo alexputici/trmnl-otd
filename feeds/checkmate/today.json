@@ -1,14 +1,14 @@
 {
- "image_url": "https://raw.githubusercontent.com/alexputici/trmnl-otd/main/feeds/checkmate/2026-12-28.png?v=fa805f009e69",
+ "image_url": "https://raw.githubusercontent.com/alexputici/trmnl-otd/main/feeds/checkmate/2026-12-29.png?v=b509473c9614",
  "to_move": "White",
- "rating": 1629,
+ "rating": 1873,
  "moves_to_win": 3,
- "puzzle_url": "https://lichess.org/training/BvqPG",
+ "puzzle_url": "https://lichess.org/training/b22h6",
  "yesterday": {
-  "solution": "Bd3 c4 Re2#",
-  "rating": 1904
+  "solution": "Qxd2 exd2 Ng6+ Kh7 Nxe7",
+  "rating": 1629
  },
  "schema": 1,
- "generated_at_epoch": 1798454951,
- "date": "2026-12-28"
+ "generated_at_epoch": 1798541300,
+ "date": "2026-12-29"
 }

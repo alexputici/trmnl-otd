@@ -1,12 +1,12 @@
 {
  "phase": "Waning Gibbous",
  "glyph": "🌖",
- "illumination_pct": 81,
- "moon_age_days": 19.0,
+ "illumination_pct": 72,
+ "moon_age_days": 20.0,
  "next_full": "Jan 22",
  "next_new": "Jan 7",
- "darkness": "bright moon",
+ "darkness": "some moonlight",
  "schema": 1,
- "generated_at_epoch": 1798454882,
- "date": "2026-12-28"
+ "generated_at_epoch": 1798541300,
+ "date": "2026-12-29"
 }
