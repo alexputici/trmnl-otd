@@ -7,9 +7,9 @@
  "current": -2,
  "high": 2,
  "low": -8,
- "aqi": 41,
+ "aqi": 40,
  "light": "7h 57m",
  "schema": 1,
- "generated_at_epoch": 1798504976,
+ "generated_at_epoch": 1798514865,
  "date": "2026-12-28"
 }
