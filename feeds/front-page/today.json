@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1798542688,
- "edition_date": "2026-12-29",
- "event_date_label": "December 28",
- "year": 1612,
- "location": "Florence",
- "headline": "GALILEO CHARTS STRANGE NEW STAR BESIDE JUPITER",
- "dispatch": "Florence, Dec. 29. Signor Galileo Galilei has marked a faint, unmoving point beside Jupiter in his nightly observations. The Tuscan astronomer entered it among the fixed stars, unaware that the object is the distant planet later called Neptune.",
- "answer": "Galileo notes Neptune as a fixed star, 1612",
+ "generated_at_epoch": 1798629078,
+ "edition_date": "2026-12-30",
+ "event_date_label": "December 29",
+ "year": 1876,
+ "location": "Ashtabula, Ohio",
+ "headline": "RAILWAY BRIDGE FALLS WITH PASSENGER TRAIN",
+ "dispatch": "ASHTABULA, Ohio, Dec. 30. A Lake Shore and Michigan Southern passenger train plunged through the bridge over the Ashtabula River last night as its iron truss gave way. Ninety-two persons were killed and 64 injured; wrecked cars caught fire in the riverbed.",
+ "answer": "Train plunges in Ashtabula bridge collapse, 1876",
  "image_url": "",
  "first_run": false
 }

@@ -3022,5 +3022,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-29T05:11:28.920983-06:00"
+ },
+ {
+  "date": "2026-12-30",
+  "date_label": "December 30",
+  "location": "Saint Petersburg",
+  "answer": "Grigori Rasputin is assassinated, 1916",
+  "wiki_url": "https://en.wikipedia.org/wiki/Christian_mysticism",
+  "title": "Rasputin awaits his assassins",
+  "year": 1916,
+  "category": "politics",
+  "image_prompt": "A candlelit aristocratic palace basement at night, a bearded mystic in a heavy dark coat stands unsuspecting beside a small table with a wine glass, while a tense young nobleman half-hidden at the stairwell grips a pistol behind his back; another shadowy conspirator watches from the corridor, velvet curtains and carved walls heightening the dread, ten seconds before violence erupts. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "Rasputin Slain in Petrograd Palace",
+  "dispatch": "PETROGRAD, Dec. 30. Grigori Rasputin, the Siberian holy man long influential at court, was killed last night at the Moika Palace. Noblemen opposed to his influence over the Imperial family are reported to have carried out the attack; police recovered his body from the Neva.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-30T05:11:18.823355-06:00"
  }
 ]
