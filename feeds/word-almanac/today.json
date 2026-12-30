@@ -1,11 +1,11 @@
 {
- "word": "afterclap",
- "pronunciation": "AF-ter-klap",
- "part_of_speech": "noun",
- "definition": "A delayed, unwelcome consequence; originally, a second blow delivered after the first.",
- "etymology": "Middle English made it from after + clap, then a blow or stroke. A physical follow-up smack became, by metaphor, the trouble that arrives after one thought the matter settled.",
- "usage": "The festivities were lovely; the afterclap was the January credit-card bill.",
+ "word": "perendinate",
+ "pronunciation": "puh-REN-dih-nayt",
+ "part_of_speech": "verb (rare, intransitive)",
+ "definition": "To put something off until the day after tomorrow; to defer beyond tomorrow, postponing a matter by one step further than procrastination ordinarily admits.",
+ "etymology": "From Latin perendinus, meaning the day after tomorrow, itself built from per- (through, beyond) plus nundinae or an older root related to dies, day. Roman legal and rhetorical writing used perendinus to mark the specific second day hence, a precise calendrical slot. The verb form perendinare appears in late Latin, meaning to delay until that further day. English borrowed it rarely but honestly, keeping the flavor of calculated, almost principled postponement.",
+ "usage": "With only two days left in the year, it is tempting to perendinate every resolution — to say not tomorrow but the day after, which conveniently falls in January and feels like a fresh start rather than a delay.",
  "schema": 1,
- "generated_at_epoch": 1798541372,
- "date": "2026-12-29"
+ "generated_at_epoch": 1798627659,
+ "date": "2026-12-30"
 }
