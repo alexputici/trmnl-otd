@@ -3038,5 +3038,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-30T05:11:18.823355-06:00"
+ },
+ {
+  "date": "2026-12-31",
+  "date_label": "December 31",
+  "location": "Times Square",
+  "answer": "Times Square holds its first New Year's ball drop, 1907",
+  "wiki_url": "https://en.wikipedia.org/wiki/Times_Square_Ball",
+  "title": "First Times Square ball drop",
+  "year": 1907,
+  "category": "other",
+  "image_prompt": "Ten seconds before midnight, a huge faceted sphere hangs motionless at the very top of a slender rooftop flagpole above a packed winter crowd; bundled spectators crane upward, hats raised and faces held in breathless anticipation, while the dark canyon of surrounding buildings frames the suspended ball. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "GREAT BALL GREETS NEW YEAR IN TIMES SQUARE",
+  "dispatch": "A great illuminated ball was lowered from the roof of One Times Square at midnight, before a dense New Year's Eve crowd. The novel signal replaced the fireworks formerly used at the square and brought the throng into the new year with a single visible stroke.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2026-12-31T05:11:33.129636-06:00"
  }
 ]

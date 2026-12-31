@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1798629078,
- "edition_date": "2026-12-30",
- "event_date_label": "December 29",
- "year": 1876,
- "location": "Ashtabula, Ohio",
- "headline": "RAILWAY BRIDGE FALLS WITH PASSENGER TRAIN",
- "dispatch": "ASHTABULA, Ohio, Dec. 30. A Lake Shore and Michigan Southern passenger train plunged through the bridge over the Ashtabula River last night as its iron truss gave way. Ninety-two persons were killed and 64 injured; wrecked cars caught fire in the riverbed.",
- "answer": "Train plunges in Ashtabula bridge collapse, 1876",
+ "generated_at_epoch": 1798715493,
+ "edition_date": "2026-12-31",
+ "event_date_label": "December 30",
+ "year": 1916,
+ "location": "Saint Petersburg",
+ "headline": "Rasputin Slain in Petrograd Palace",
+ "dispatch": "PETROGRAD, Dec. 30. Grigori Rasputin, the Siberian holy man long influential at court, was killed last night at the Moika Palace. Noblemen opposed to his influence over the Imperial family are reported to have carried out the attack; police recovered his body from the Neva.",
+ "answer": "Grigori Rasputin is assassinated, 1916",
  "image_url": "",
  "first_run": false
 }
