@@ -1,11 +1,11 @@
 {
- "word": "brumation",
- "pronunciation": "broo-MAY-shən",
- "part_of_speech": "noun",
- "definition": "A winter period of greatly reduced activity and metabolism in reptiles and other ectothermic animals, analogous to hibernation but not identical to it.",
- "etymology": "Coined in the 1960s from Latin bruma, “winter,” with the pattern of hibernation in mind. The word gives cold-blooded animals their own name for lying low through the dark season.",
- "usage": "As December deepens, the tortoise enters brumation, waking occasionally to drink before settling again into stillness.",
+ "word": "noctivagant",
+ "pronunciation": "nok-TIV-uh-gunt",
+ "part_of_speech": "adjective",
+ "definition": "Wandering or roaming about in the night; given to nightly excursions.",
+ "etymology": "From Latin nox, noctis, meaning night, and vagari, to wander. The same vagari that gives us vagrant and vague — the sense of drifting without fixed aim — was hitched to the darkness, producing a word for those who belong more to the midnight streets than the daylit ones.",
+ "usage": "On this last night of the year the city fills with noctivagant crowds, spilling from doorways into the cold, wandering from one glowing window to the next as if the turning of a calendar requires witnesses out in the dark.",
  "schema": 1,
- "generated_at_epoch": 1798627744,
- "date": "2026-12-30"
+ "generated_at_epoch": 1798714075,
+ "date": "2026-12-31"
 }
