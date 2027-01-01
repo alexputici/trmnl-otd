@@ -1,11 +1,11 @@
 {
- "word": "calends",
- "pronunciation": "KAL-endz",
- "part_of_speech": "noun (plural)",
- "definition": "The first day of the month in the ancient Roman calendar; by extension, any new beginning reckoned from a fixed starting point.",
- "etymology": "From Latin Kalendae, the name Romans gave to the first day of each month, itself from calare, meaning to call out or proclaim — because the pontiffs would publicly announce on that day whether the month held 29 or 31 days. The word passed through Old French into English by the thirteenth century. It survives in the sardonic phrase 'at the Greek calends,' meaning never, since the Greeks had no calends at all.",
- "usage": "Standing at the calends of a new year, she felt the old Roman weight of the word — that someone, somewhere, had once stood in a forum and called out this very morning to whoever would listen.",
+ "word": "noumenia",
+ "pronunciation": "noo-MEE-nee-uh",
+ "part_of_speech": "noun",
+ "definition": "The new moon; also, the first day of a lunar month.",
+ "etymology": "It came through Latin from Greek noumēnia, “new moon,” formed from neos, “new,” and mēn, “moon” or “month.” In the ancient Greek calendar, the moon’s fresh beginning named the day as well as the phase.",
+ "usage": "On this January first, a small noumenia of the civil year, even a familiar street can seem newly minted.",
  "schema": 1,
- "generated_at_epoch": 1798800460,
+ "generated_at_epoch": 1798800544,
  "date": "2027-01-01"
 }
