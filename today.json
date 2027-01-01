@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-31T05:11:33.129636-06:00",
- "generated_at_epoch": 1798715493,
- "date": "2026-12-31",
- "date_label": "December 31",
- "location": "Times Square",
+ "generated_at": "2027-01-01T05:11:11.324681-06:00",
+ "generated_at_epoch": 1798801871,
+ "date": "2027-01-01",
+ "date_label": "January 1",
+ "location": "Ellis Island",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "Grigori Rasputin is assassinated, 1916",
-  "wiki_url": "https://en.wikipedia.org/wiki/Christian_mysticism"
+  "answer": "Times Square holds its first New Year's ball drop, 1907",
+  "wiki_url": "https://en.wikipedia.org/wiki/Times_Square_Ball"
  }
 }

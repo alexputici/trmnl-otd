@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1798715493,
- "edition_date": "2026-12-31",
- "event_date_label": "December 30",
- "year": 1916,
- "location": "Saint Petersburg",
- "headline": "Rasputin Slain in Petrograd Palace",
- "dispatch": "PETROGRAD, Dec. 30. Grigori Rasputin, the Siberian holy man long influential at court, was killed last night at the Moika Palace. Noblemen opposed to his influence over the Imperial family are reported to have carried out the attack; police recovered his body from the Neva.",
- "answer": "Grigori Rasputin is assassinated, 1916",
+ "generated_at_epoch": 1798801871,
+ "edition_date": "2027-01-01",
+ "event_date_label": "December 31",
+ "year": 1907,
+ "location": "Times Square",
+ "headline": "GREAT BALL GREETS NEW YEAR IN TIMES SQUARE",
+ "dispatch": "A great illuminated ball was lowered from the roof of One Times Square at midnight, before a dense New Year's Eve crowd. The novel signal replaced the fireworks formerly used at the square and brought the throng into the new year with a single visible stroke.",
+ "answer": "Times Square holds its first New Year's ball drop, 1907",
  "image_url": "",
  "first_run": false
 }

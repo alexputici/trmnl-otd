@@ -3054,5 +3054,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2026-12-31T05:11:33.129636-06:00"
+ },
+ {
+  "date": "2027-01-01",
+  "date_label": "January 1",
+  "location": "Ellis Island",
+  "answer": "Ellis Island opens to immigrants, 1892",
+  "wiki_url": "https://en.wikipedia.org/wiki/Ellis_Island",
+  "title": "Ellis Island opens",
+  "year": 1892,
+  "category": "other",
+  "image_prompt": "Ten seconds before opening, a nervous immigrant mother and two children stand at the foot of a ferry gangplank facing the great brick immigration station, their bundled luggage at their feet; a uniformed inspector holds one hand poised above the newly unlatched gate while a queue presses forward behind them, harbor water and steam ferry looming beyond, no signs or readable papers. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "NEW IMMIGRANT STATION OPENS AT ELLIS ISLAND",
+  "dispatch": "The new federal immigration station at Ellis Island opened yesterday in New York Harbor. Annie Moore, a 15-year-old arriving from Ireland with her brothers, was received as its first immigrant, beginning operations at the replacement for the old Castle Garden depot.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2027-01-01T05:11:11.324681-06:00"
  }
 ]
