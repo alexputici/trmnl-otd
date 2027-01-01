@@ -4,12 +4,12 @@
  "observation": "Kp 5 meets 0% cloud near 9 p.m..",
  "action": "Step outside during 8-10 p.m. and look north.",
  "signal": "Kp 5",
- "current": 4,
+ "current": 0,
  "high": 4,
- "low": -2,
- "aqi": 51,
+ "low": -1,
+ "aqi": 55,
  "light": "7h 59m",
  "schema": 1,
- "generated_at_epoch": 1798751917,
+ "generated_at_epoch": 1798763984,
  "date": "2026-12-31"
 }
