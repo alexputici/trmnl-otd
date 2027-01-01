@@ -1,14 +1,14 @@
 {
- "image_url": "https://raw.githubusercontent.com/alexputici/trmnl-otd/main/feeds/checkmate/2026-12-31.png?v=0b9a45d8174c",
- "to_move": "Black",
- "rating": 1913,
+ "image_url": "https://raw.githubusercontent.com/alexputici/trmnl-otd/main/feeds/checkmate/2027-01-01.png?v=968f25f9bcbb",
+ "to_move": "White",
+ "rating": 1660,
  "moves_to_win": 3,
- "puzzle_url": "https://lichess.org/training/eHjBk",
+ "puzzle_url": "https://lichess.org/training/XNDYY",
  "yesterday": {
-  "solution": "Qf4 Qg3 Nf2+ Qxf2 Qxf2",
-  "rating": 2003
+  "solution": "a6 Kf2 Kf4 Ke2 Kg3",
+  "rating": 1913
  },
  "schema": 1,
- "generated_at_epoch": 1798714150,
- "date": "2026-12-31"
+ "generated_at_epoch": 1798800460,
+ "date": "2027-01-01"
 }
