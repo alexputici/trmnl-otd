@@ -1,11 +1,11 @@
 {
- "word": "intercalary",
- "pronunciation": "in-TER-kuh-lair-ee",
+ "word": "janiform",
+ "pronunciation": "JAN-ih-form",
  "part_of_speech": "adjective",
- "definition": "Inserted into the calendar to harmonize it with the solar year; by extension, anything interpolated or inserted into an existing sequence, standing outside the normal order of things.",
- "etymology": "From Latin intercalaris, built on intercalare, to call or proclaim something inserted between — inter meaning between, and calare meaning to call or announce publicly. The Romans would formally proclaim the insertion of extra days, calling them into official existence. The same root calare gives us calendar itself, those days that were called out at the start of each month.",
- "usage": "The days between Christmas and Epiphany have always felt intercalary to me, as though time itself had briefly stepped outside its own proceedings and forgotten to keep count.",
+ "definition": "Having two faces or aspects; especially, looking in opposite directions at once.",
+ "etymology": "Coined in modern English from Janus, the Roman god of doorways, beginnings, and endings, who was conventionally shown with one face turned toward the past and one toward the future, plus -form, “shaped.”",
+ "usage": "The first days of January feel janiform: one eye reviews the year gone by, while the other searches ahead.",
  "schema": 1,
- "generated_at_epoch": 1798886874,
+ "generated_at_epoch": 1798886936,
  "date": "2027-01-02"
 }
