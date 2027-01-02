@@ -1,12 +1,12 @@
 {
- "phase": "Last Quarter",
- "glyph": "🌗",
- "illumination_pct": 41,
- "moon_age_days": 23.0,
+ "phase": "Waning Crescent",
+ "glyph": "🌘",
+ "illumination_pct": 31,
+ "moon_age_days": 24.0,
  "next_full": "Jan 22",
  "next_new": "Jan 7",
- "darkness": "some moonlight",
+ "darkness": "dark skies",
  "schema": 1,
- "generated_at_epoch": 1798800460,
- "date": "2027-01-01"
+ "generated_at_epoch": 1798886874,
+ "date": "2027-01-02"
 }

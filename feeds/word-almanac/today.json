@@ -1,11 +1,11 @@
 {
- "word": "noumenia",
- "pronunciation": "noo-MEE-nee-uh",
- "part_of_speech": "noun",
- "definition": "The new moon; also, the first day of a lunar month.",
- "etymology": "It came through Latin from Greek noumēnia, “new moon,” formed from neos, “new,” and mēn, “moon” or “month.” In the ancient Greek calendar, the moon’s fresh beginning named the day as well as the phase.",
- "usage": "On this January first, a small noumenia of the civil year, even a familiar street can seem newly minted.",
+ "word": "intercalary",
+ "pronunciation": "in-TER-kuh-lair-ee",
+ "part_of_speech": "adjective",
+ "definition": "Inserted into the calendar to harmonize it with the solar year; by extension, anything interpolated or inserted into an existing sequence, standing outside the normal order of things.",
+ "etymology": "From Latin intercalaris, built on intercalare, to call or proclaim something inserted between — inter meaning between, and calare meaning to call or announce publicly. The Romans would formally proclaim the insertion of extra days, calling them into official existence. The same root calare gives us calendar itself, those days that were called out at the start of each month.",
+ "usage": "The days between Christmas and Epiphany have always felt intercalary to me, as though time itself had briefly stepped outside its own proceedings and forgotten to keep count.",
  "schema": 1,
- "generated_at_epoch": 1798800544,
- "date": "2027-01-01"
+ "generated_at_epoch": 1798886874,
+ "date": "2027-01-02"
 }
