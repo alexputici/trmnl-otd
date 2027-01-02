@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at_epoch": 1798801871,
- "edition_date": "2027-01-01",
- "event_date_label": "December 31",
- "year": 1907,
- "location": "Times Square",
- "headline": "GREAT BALL GREETS NEW YEAR IN TIMES SQUARE",
- "dispatch": "A great illuminated ball was lowered from the roof of One Times Square at midnight, before a dense New Year's Eve crowd. The novel signal replaced the fireworks formerly used at the square and brought the throng into the new year with a single visible stroke.",
- "answer": "Times Square holds its first New Year's ball drop, 1907",
+ "generated_at_epoch": 1798888203,
+ "edition_date": "2027-01-02",
+ "event_date_label": "January 1",
+ "year": 1892,
+ "location": "Ellis Island",
+ "headline": "NEW IMMIGRANT STATION OPENS AT ELLIS ISLAND",
+ "dispatch": "The new federal immigration station at Ellis Island opened yesterday in New York Harbor. Annie Moore, a 15-year-old arriving from Ireland with her brothers, was received as its first immigrant, beginning operations at the replacement for the old Castle Garden depot.",
+ "answer": "Ellis Island opens to immigrants, 1892",
  "image_url": "",
  "first_run": false
 }

@@ -3070,5 +3070,21 @@
   "image_url": "",
   "fallback": true,
   "generated_at": "2027-01-01T05:11:11.324681-06:00"
+ },
+ {
+  "date": "2027-01-02",
+  "date_label": "January 2",
+  "location": "Trenton",
+  "answer": "Washington repels the British at Trenton, 1777",
+  "wiki_url": "https://en.wikipedia.org/wiki/American_Revolutionary_War",
+  "title": "Washington holds Assunpink Creek",
+  "year": 1777,
+  "category": "other",
+  "image_prompt": "A winter dusk battlefield beside a narrow creek, Continental infantry crouched behind a low embankment with muskets raised while a mounted commander in a cloak turns toward a stone bridge; across the water, red-coated soldiers emerge through snow and smoke, still several paces from the crossing. The instant is taut before the first close volley, with bare trees, broken ice, and cannon wheels framing the bridge. Woodcut / linocut print, stark black and white, high contrast, bold carved lines, dramatic chiaroscuro, no gray midtones, no text or lettering anywhere in the image. Wide cinematic landscape composition with the key subject and all important elements inside the central band of the frame (the top and bottom 20% will be cropped away).",
+  "headline": "GENERAL WASHINGTON REPULSES KING'S TROOPS AT TRENTON",
+  "dispatch": "Trenton, Jan. 3. General Washington's troops held the line at Assunpink Creek last evening, driving back repeated British attempts to cross into the town. The Americans, posted behind the creek and its bridge, preserved their force through the night after sharp cannon and musket fire.",
+  "image_url": "",
+  "fallback": true,
+  "generated_at": "2027-01-02T05:10:03.206958-06:00"
  }
 ]

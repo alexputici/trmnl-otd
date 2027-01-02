@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2027-01-01T05:11:11.324681-06:00",
- "generated_at_epoch": 1798801871,
- "date": "2027-01-01",
- "date_label": "January 1",
- "location": "Ellis Island",
+ "generated_at": "2027-01-02T05:10:03.206958-06:00",
+ "generated_at_epoch": 1798888203,
+ "date": "2027-01-02",
+ "date_label": "January 2",
+ "location": "Trenton",
  "image_url": "",
  "fallback": true,
  "yesterday": {
-  "answer": "Times Square holds its first New Year's ball drop, 1907",
-  "wiki_url": "https://en.wikipedia.org/wiki/Times_Square_Ball"
+  "answer": "Ellis Island opens to immigrants, 1892",
+  "wiki_url": "https://en.wikipedia.org/wiki/Ellis_Island"
  }
 }
